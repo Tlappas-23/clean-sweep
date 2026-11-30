@@ -1,12 +1,12 @@
 {
-  "k": 5,
+  "k": 4,
   "silhouette": {
-    "4": 0.145,
-    "5": 0.1501,
-    "6": 0.1478,
-    "7": 0.145,
-    "8": 0.1412,
-    "9": 0.1326
+    "4": 0.1516,
+    "5": 0.1488,
+    "6": 0.1474,
+    "7": 0.148,
+    "8": 0.1409,
+    "9": 0.1333
   },
   "features": [
     "fame",
@@ -25,60 +25,18 @@
     "genre_Thriller",
     "genre_Biography",
     "genre_Sci-Fi",
-    "genre_Mystery",
     "genre_Fantasy",
+    "genre_Mystery",
     "genre_Animation"
   ],
   "era_weight": 0.5,
   "types": [
     {
       "label": "Ensemble Player",
-      "size": 182,
-      "mean_fame": 12.496,
-      "mean_lead_share": 0.125,
-      "median_year": 1969,
-      "examples": [
-        "Takashi Shimura",
-        "Simon Oakland",
-        "Charles Bronson",
-        "Jack Kehoe",
-        "Verna Felton"
-      ]
-    },
-    {
-      "label": "Working Actor",
-      "size": 251,
-      "mean_fame": 14.384,
-      "mean_lead_share": 0.223,
-      "median_year": 1990,
-      "examples": [
-        "Anthony Daniels",
-        "Stellan Skarsg\u00e5rd",
-        "Sean Bean",
-        "Djimon Hounsou",
-        "Jon Favreau"
-      ]
-    },
-    {
-      "label": "Marquee Lead",
-      "size": 157,
-      "mean_fame": 15.535,
-      "mean_lead_share": 0.64,
-      "median_year": 2003,
-      "examples": [
-        "Brad Pitt",
-        "Samuel L. Jackson",
-        "Leonardo DiCaprio",
-        "Morgan Freeman",
-        "Tom Hanks"
-      ]
-    },
-    {
-      "label": "Supporting Regular",
-      "size": 386,
-      "mean_fame": 14.612,
-      "mean_lead_share": 0.129,
-      "median_year": 2006,
+      "size": 491,
+      "mean_fame": 14.698,
+      "mean_lead_share": 0.135,
+      "median_year": 2004,
       "examples": [
         "Orlando Bloom",
         "Cillian Murphy",
@@ -88,17 +46,45 @@
       ]
     },
     {
-      "label": "Leading Player",
-      "size": 264,
-      "mean_fame": 13.913,
-      "mean_lead_share": 0.705,
-      "median_year": 1991,
+      "label": "Marquee Lead",
+      "size": 205,
+      "mean_fame": 15.392,
+      "mean_lead_share": 0.575,
+      "median_year": 1998,
+      "examples": [
+        "Brad Pitt",
+        "Samuel L. Jackson",
+        "Leonardo DiCaprio",
+        "Morgan Freeman",
+        "Tom Hanks"
+      ]
+    },
+    {
+      "label": "Working Actor",
+      "size": 301,
+      "mean_fame": 13.855,
+      "mean_lead_share": 0.679,
+      "median_year": 1987,
       "examples": [
         "Elijah Wood",
         "Joseph Gordon-Levitt",
         "Anne Hathaway",
-        "Michael Fassbender",
-        "Daniel Radcliffe"
+        "Daniel Radcliffe",
+        "Timoth\u00e9e Chalamet"
+      ]
+    },
+    {
+      "label": "Supporting Regular",
+      "size": 247,
+      "mean_fame": 12.773,
+      "mean_lead_share": 0.114,
+      "median_year": 1972,
+      "examples": [
+        "Richard Dysart",
+        "Takashi Shimura",
+        "John McIntire",
+        "Keenan Wynn",
+        "Joe Spinell"
       ]
     }
   ]

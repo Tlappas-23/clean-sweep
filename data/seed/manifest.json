@@ -1,7 +1,7 @@
 {
   "tables": {
     "actors": {
-      "bytes": 60642,
+      "bytes": 60727,
       "columns": [
         "person_id",
         "name",
@@ -20,11 +20,11 @@
         "cluster_id",
         "casting_type"
       ],
-      "rows": 1240,
-      "sha256": "7eb08a6f43aec372c7b092cfc37433a1177a754d7fcf7b8d761b11960eb31b6b"
+      "rows": 1244,
+      "sha256": "5f60151bf0e4d2b0e2e5451a67f4cc56110b9566431833684ecde9ca55132354"
     },
     "contenders": {
-      "bytes": 1957970,
+      "bytes": 1897772,
       "columns": [
         "contender_id",
         "category",
@@ -49,11 +49,11 @@
         "popularity",
         "box_office"
       ],
-      "rows": 49844,
-      "sha256": "7d85722b2a4838c6fbdd9a00b0648472a748c4353a2e855164022a706b4fd200"
+      "rows": 49964,
+      "sha256": "b7c98704355a15b039bc16125518cfcd3019301d9da1315a690bd9fe4829de34"
     },
     "costars": {
-      "bytes": 142810,
+      "bytes": 143402,
       "columns": [
         "actor_a",
         "actor_b",
@@ -62,11 +62,11 @@
         "best_film_id",
         "best_notability"
       ],
-      "rows": 17849,
-      "sha256": "01813678ce0767aad6d51f3f15083a73b19d3166e7176977c07d7fb535147ec5"
+      "rows": 17891,
+      "sha256": "d2f34849b77c26bd4eaba710533497cc054aacba70ee44a92ccfe263b95a8067"
     },
     "films": {
-      "bytes": 284022,
+      "bytes": 283829,
       "columns": [
         "film_id",
         "title",
@@ -89,19 +89,19 @@
         "award_standing",
         "box_office_est_usd"
       ],
-      "rows": 4185,
-      "sha256": "dc16c7da7e7de88816fdec1f514b7b8e0817be842a3c645164f644239766d2cb"
+      "rows": 4182,
+      "sha256": "c91686f01b238af8f55b1a7a6e850f993f8dec86f97931ad03b8d133b997930c"
     },
     "ml_scores": {
-      "bytes": 555589,
+      "bytes": 559529,
       "columns": [
         "contender_id",
         "prestige",
         "archetype",
         "cluster_id"
       ],
-      "rows": 49844,
-      "sha256": "fb4dff5845943bd91e8a189a29fadb5f2ca0e91c5247af91e66a937bcc3adb5c"
+      "rows": 49964,
+      "sha256": "0c7dde7762a3d30a49130883a9735282b476bc7815909c168a654f6cacef15d2"
     }
   },
   "version": 1
