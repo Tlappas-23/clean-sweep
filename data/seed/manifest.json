@@ -24,7 +24,7 @@
       "sha256": "5f60151bf0e4d2b0e2e5451a67f4cc56110b9566431833684ecde9ca55132354"
     },
     "contenders": {
-      "bytes": 1897772,
+      "bytes": 1961970,
       "columns": [
         "contender_id",
         "category",
@@ -50,7 +50,7 @@
         "box_office"
       ],
       "rows": 49964,
-      "sha256": "b7c98704355a15b039bc16125518cfcd3019301d9da1315a690bd9fe4829de34"
+      "sha256": "9f673c23b058823e7cef4db4cddb8518bf38cb83323068c1ae660e3f21174d4a"
     },
     "costars": {
       "bytes": 143402,
