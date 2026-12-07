@@ -32,14 +32,14 @@
         "coverage": 0.993
       },
       "2010": {
-        "films_with_revenue": 583,
-        "median_usd": 177200000.0,
-        "coverage": 0.977
+        "films_with_revenue": 584,
+        "median_usd": 176893350.0,
+        "coverage": 0.978
       },
       "2020": {
         "films_with_revenue": 288,
         "median_usd": 106014160.0,
-        "coverage": 0.85
+        "coverage": 0.852
       }
     },
     "median_usd_by_decade_and_category": {
@@ -98,7 +98,7 @@
         "actress": 129500000.0,
         "comedy": 169327687.0,
         "director": 158733820.0,
-        "horror": 57300124.0,
+        "horror": 57740270.0,
         "picture": 152700626.0,
         "supporting_actor": 159386490.0,
         "supporting_actress": 130195052.0
@@ -108,7 +108,7 @@
         "actress": 216600000.0,
         "comedy": 183756428.0,
         "director": 251735904.0,
-        "horror": 76656990.0,
+        "horror": 74700000.0,
         "picture": 235957472.0,
         "supporting_actor": 251171807.0,
         "supporting_actress": 212902372.0
@@ -116,7 +116,7 @@
       "2020": {
         "actor": 126542249.0,
         "actress": 129192484.0,
-        "comedy": 113360085.0,
+        "comedy": 115483601.0,
         "director": 136599112.0,
         "horror": 77316812.0,
         "picture": 127180000.0,
@@ -126,44 +126,44 @@
     }
   },
   "validation": {
-    "n_known": 3376,
-    "n_missing": 806,
-    "beta": 0.7496,
+    "n_known": 3377,
+    "n_missing": 804,
+    "beta": 0.7467,
     "within_year_spearman": {
       "estimator": {
-        "mean": 0.5299,
-        "ci95": 0.0729,
+        "mean": 0.5269,
+        "ci95": 0.0721,
         "n_years": 76
       },
       "group_median": {
-        "mean": 0.2151,
-        "ci95": 0.0902,
+        "mean": 0.2205,
+        "ci95": 0.0912,
         "n_years": 76
       },
       "votes_only": {
-        "mean": 0.4536,
-        "ci95": 0.0787,
+        "mean": 0.4663,
+        "ci95": 0.078,
         "n_years": 76
       }
     },
     "vs_group_median": {
       "n_years": 76,
-      "median_gain": 0.2769,
-      "years_improved": 63,
-      "p_value": 1.2947831259239494e-10,
+      "median_gain": 0.2251,
+      "years_improved": 65,
+      "p_value": 4.682297602241479e-11,
       "test": "wilcoxon signed-rank (one-sided)",
       "significant_at_05": true
     },
     "vs_votes_only": {
       "n_years": 76,
-      "median_gain": 0.0392,
-      "years_improved": 47,
-      "p_value": 0.005872910652556795,
+      "median_gain": 0.036,
+      "years_improved": 45,
+      "p_value": 0.016950236028648306,
       "test": "wilcoxon signed-rank (one-sided)",
       "significant_at_05": true
     },
-    "mean_absolute_log_error": 1.0883,
-    "share_within_factor_of_3": 0.6635,
+    "mean_absolute_log_error": 1.0781,
+    "share_within_factor_of_3": 0.668,
     "min_group": 8,
     "folds": 5
   }

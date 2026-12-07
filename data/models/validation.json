@@ -1,10 +1,10 @@
 {
   "scope": "six Academy categories only; genre crowns excluded as circular",
-  "n_rows": 47600,
+  "n_rows": 47601,
   "n_winners": 460,
   "split": {
     "train_below": 2019,
-    "n_train": 42679,
+    "n_train": 42680,
     "n_test": 4921
   },
   "leakage_audit": {
@@ -25,7 +25,7 @@
       },
       {
         "feature": "audience",
-        "auc": 0.7307
+        "auc": 0.7306
       },
       {
         "feature": "rt_critic",
@@ -33,7 +33,7 @@
       },
       {
         "feature": "genre_Drama",
-        "auc": 0.6729
+        "auc": 0.6726
       },
       {
         "feature": "runtime_minutes",
@@ -56,27 +56,27 @@
     "clean": true
   },
   "held_out_auc": {
-    "point": 0.8993,
+    "point": 0.9053,
     "ci95": [
-      0.8545,
-      0.9386
+      0.8643,
+      0.942
     ],
     "resamples": 2000,
     "n_positives": 43
   },
   "permutation_test": {
-    "observed_auc": 0.8993,
-    "null_mean_auc": 0.4221,
-    "null_max_auc": 0.6749,
-    "null_sd": 0.0941,
+    "observed_auc": 0.9053,
+    "null_mean_auc": 0.4332,
+    "null_max_auc": 0.6744,
+    "null_sd": 0.0984,
     "rounds": 50,
     "p_value": 0.0196,
     "beats_null": true
   },
   "baselines": {
     "model": {
-      "roc_auc": 0.8993,
-      "average_precision": 0.1792,
+      "roc_auc": 0.9053,
+      "average_precision": 0.2115,
       "n": 4921
     },
     "acclaim (IMDb rating percentile)": {
@@ -85,7 +85,7 @@
       "n": 4921
     },
     "popularity (vote count percentile)": {
-      "roc_auc": 0.7242,
+      "roc_auc": 0.7238,
       "average_precision": 0.0385,
       "n": 4921
     },
@@ -101,21 +101,21 @@
     }
   },
   "calibration": {
-    "brier": 0.046,
+    "brier": 0.0491,
     "brier_constant_baseline": 0.0087,
     "beats_constant": false,
-    "ece": 0.0854,
+    "ece": 0.0903,
     "base_rate": 0.00874,
-    "mean_predicted": 0.0941,
+    "mean_predicted": 0.099,
     "note": "Fitted with class_weight='balanced', which inflates probabilities. Prestige is a within-pool rank, where inflation cancels, so ranking quality (ROC-AUC) is the supported claim and calibration is not."
   },
-  "beats_best_baseline_by": 0.1067,
+  "beats_best_baseline_by": 0.1127,
   "margin_over_best_baseline": {
     "baseline": "acclaim (IMDb rating percentile)",
-    "point": 0.1067,
+    "point": 0.1128,
     "ci95": [
-      0.0365,
-      0.1742
+      0.0442,
+      0.1794
     ],
     "resamples": 2000,
     "excludes_zero": true

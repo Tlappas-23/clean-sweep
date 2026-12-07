@@ -1,7 +1,7 @@
 {
   "tables": {
     "actors": {
-      "bytes": 60727,
+      "bytes": 60654,
       "columns": [
         "person_id",
         "name",
@@ -21,10 +21,10 @@
         "casting_type"
       ],
       "rows": 1244,
-      "sha256": "5f60151bf0e4d2b0e2e5451a67f4cc56110b9566431833684ecde9ca55132354"
+      "sha256": "1dd5153b72893957d14b28ac3a5114b9249a127c9832bb58f1264493c0d75802"
     },
     "contenders": {
-      "bytes": 1961967,
+      "bytes": 1897817,
       "columns": [
         "contender_id",
         "category",
@@ -49,11 +49,11 @@
         "popularity",
         "box_office"
       ],
-      "rows": 49964,
-      "sha256": "e04e9c7ded8977b4ae5d96878289907d40322088570d55263694a8f6e8bfb9a5"
+      "rows": 49963,
+      "sha256": "9419f8f67c55a992c45c5d7cbeee7bd3408dd3327b0349a90c5cdde3f945c283"
     },
     "costars": {
-      "bytes": 143402,
+      "bytes": 143213,
       "columns": [
         "actor_a",
         "actor_b",
@@ -63,10 +63,10 @@
         "best_notability"
       ],
       "rows": 17891,
-      "sha256": "d2f34849b77c26bd4eaba710533497cc054aacba70ee44a92ccfe263b95a8067"
+      "sha256": "1ce9757758a67fd2635666709884f85016c8f5ba404138b532d67021ef6441a3"
     },
     "films": {
-      "bytes": 283789,
+      "bytes": 283756,
       "columns": [
         "film_id",
         "title",
@@ -89,19 +89,19 @@
         "award_standing",
         "box_office_est_usd"
       ],
-      "rows": 4182,
-      "sha256": "a9dd8d19b206f8e94b83db8d07b79502af817a00bbbc1e2e459c5a3e7f7a6ab0"
+      "rows": 4181,
+      "sha256": "6a40df6f4de8f003f857c925be364de8004149c18cb8c7cf730f9dbc1d8619e2"
     },
     "ml_scores": {
-      "bytes": 563469,
+      "bytes": 556265,
       "columns": [
         "contender_id",
         "prestige",
         "archetype",
         "cluster_id"
       ],
-      "rows": 49964,
-      "sha256": "acc18b5be80219e2d3e7382dfbd03ac099cdfe3ab133371e5b22a93b6133a4d3"
+      "rows": 49963,
+      "sha256": "3ba39bc9c9ac80301062de7a7db43b1495f953d60ffa1b40a88719b9e7bc6e95"
     }
   },
   "version": 1
