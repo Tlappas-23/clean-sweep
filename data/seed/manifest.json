@@ -66,7 +66,7 @@
       "sha256": "1ce9757758a67fd2635666709884f85016c8f5ba404138b532d67021ef6441a3"
     },
     "films": {
-      "bytes": 283756,
+      "bytes": 283753,
       "columns": [
         "film_id",
         "title",
@@ -90,7 +90,7 @@
         "box_office_est_usd"
       ],
       "rows": 4181,
-      "sha256": "6a40df6f4de8f003f857c925be364de8004149c18cb8c7cf730f9dbc1d8619e2"
+      "sha256": "142b42e21a2b4540149ee605bd540e816ee0b52fc669669a3be7b177629fa329"
     },
     "ml_scores": {
       "bytes": 556265,
