@@ -79,7 +79,7 @@
         "runtime_minutes": 127.6911,
         "year": 2002.0374,
         "log_box_office": 18.7784,
-        "rt_critic": 83.1058,
+        "rt_critic": 83.105,
         "metascore": 72.8203,
         "genre_Drama": 0.579,
         "genre_Comedy": 0.2747,
@@ -154,7 +154,7 @@
       "film_id": "tt0042296",
       "title": "Caged",
       "year": 1950,
-      "x": -0.5237,
+      "x": -0.5236,
       "y": -0.7198,
       "archetype": "Genre Picture"
     },
@@ -202,7 +202,7 @@
       "film_id": "tt0155548",
       "title": "Bhedi Bungla",
       "year": 1950,
-      "x": -2.6507,
+      "x": -2.6506,
       "y": -3.2085,
       "archetype": "Genre Picture"
     },
@@ -211,7 +211,7 @@
       "title": "The Fall of the House of Usher",
       "year": 1950,
       "x": -2.3209,
-      "y": -2.5022,
+      "y": -2.5023,
       "archetype": "Genre Picture"
     },
     {
@@ -226,7 +226,7 @@
       "film_id": "tt0043278",
       "title": "An American in Paris",
       "year": 1951,
-      "x": 1.316,
+      "x": 1.3161,
       "y": -1.2075,
       "archetype": "Cult Favourite"
     },
@@ -274,8 +274,8 @@
       "film_id": "tt0043778",
       "title": "The Man from Planet X",
       "year": 1951,
-      "x": -0.9299,
-      "y": -2.0384,
+      "x": -0.9298,
+      "y": -2.0385,
       "archetype": "Genre Picture"
     },
     {
@@ -314,8 +314,8 @@
       "film_id": "tt0043924",
       "title": "A Place in the Sun",
       "year": 1951,
-      "x": 1.3664,
-      "y": -1.0029,
+      "x": 1.3665,
+      "y": -1.0028,
       "archetype": "Cult Favourite"
     },
     {
@@ -323,7 +323,7 @@
       "title": "Quo Vadis",
       "year": 1951,
       "x": 0.986,
-      "y": 0.1615,
+      "y": 0.1616,
       "archetype": "Modern Classic"
     },
     {
@@ -386,7 +386,7 @@
       "film_id": "tt0044706",
       "title": "High Noon",
       "year": 1952,
-      "x": 1.7435,
+      "x": 1.7436,
       "y": -1.2255,
       "archetype": "Cult Favourite"
     },
@@ -394,7 +394,7 @@
       "film_id": "tt0044741",
       "title": "Ikiru",
       "year": 1952,
-      "x": 2.9323,
+      "x": 2.9324,
       "y": -1.9657,
       "archetype": "Cult Favourite"
     },
@@ -411,7 +411,7 @@
       "title": "Jack and the Beanstalk",
       "year": 1952,
       "x": -2.11,
-      "y": -2.0022,
+      "y": -2.0023,
       "archetype": "Genre Picture"
     },
     {
@@ -434,7 +434,7 @@
       "film_id": "tt0045012",
       "title": "Pat and Mike",
       "year": 1952,
-      "x": 0.3119,
+      "x": 0.312,
       "y": -1.3727,
       "archetype": "Cult Favourite"
     },
@@ -443,7 +443,7 @@
       "title": "The Quiet Man",
       "year": 1952,
       "x": 1.8549,
-      "y": -1.0522,
+      "y": -1.0521,
       "archetype": "Cult Favourite"
     },
     {
@@ -482,8 +482,8 @@
       "film_id": "tt0202948",
       "title": "Ghost Story: Passion in Fukagawa",
       "year": 1952,
-      "x": -1.6981,
-      "y": -3.1415,
+      "x": -1.698,
+      "y": -3.1416,
       "archetype": "Genre Picture"
     },
     {
@@ -491,7 +491,7 @@
       "title": "You Really Deserve It",
       "year": 1952,
       "x": -0.7373,
-      "y": -2.6743,
+      "y": -2.6744,
       "archetype": "Genre Picture"
     },
     {
@@ -499,14 +499,14 @@
       "title": "Abbott and Costello Go to Mars",
       "year": 1953,
       "x": -2.2974,
-      "y": -2.1815,
+      "y": -2.1816,
       "archetype": "Genre Picture"
     },
     {
       "film_id": "tt0045469",
       "title": "Abbott and Costello Meet Dr. Jekyll and Mr. Hyde",
       "year": 1953,
-      "x": -1.1723,
+      "x": -1.1722,
       "y": -2.2493,
       "archetype": "Genre Picture"
     },
@@ -539,7 +539,7 @@
       "title": "Donovan's Brain",
       "year": 1953,
       "x": -2.0801,
-      "y": -1.3909,
+      "y": -1.391,
       "archetype": "Genre Picture"
     },
     {
@@ -562,7 +562,7 @@
       "film_id": "tt0045920",
       "title": "It Came from Outer Space",
       "year": 1953,
-      "x": -0.5408,
+      "x": -0.5407,
       "y": -2.1973,
       "archetype": "Genre Picture"
     },
@@ -570,16 +570,16 @@
       "film_id": "tt0046057",
       "title": "The Maze",
       "year": 1953,
-      "x": -1.3449,
-      "y": -1.9282,
+      "x": -1.3448,
+      "y": -1.9283,
       "archetype": "Genre Picture"
     },
     {
       "film_id": "tt0046066",
       "title": "Mesa of Lost Women",
       "year": 1953,
-      "x": -3.3486,
-      "y": -2.2114,
+      "x": -3.3485,
+      "y": -2.2115,
       "archetype": "Genre Picture"
     },
     {
@@ -603,7 +603,7 @@
       "title": "Phantom from Space",
       "year": 1953,
       "x": -2.4203,
-      "y": -2.1043,
+      "y": -2.1044,
       "archetype": "Genre Picture"
     },
     {
@@ -618,7 +618,7 @@
       "film_id": "tt0046268",
       "title": "The Wages of Fear",
       "year": 1953,
-      "x": 2.7312,
+      "x": 2.7313,
       "y": -2.0525,
       "archetype": "Cult Favourite"
     },
@@ -651,14 +651,14 @@
       "title": "Torch Song",
       "year": 1953,
       "x": -1.2616,
-      "y": -1.7663,
+      "y": -1.7664,
       "archetype": "Genre Picture"
     },
     {
       "film_id": "tt0046487",
       "title": "Monsieur Hulot's Holiday",
       "year": 1953,
-      "x": 1.2953,
+      "x": 1.2954,
       "y": -1.4287,
       "archetype": "Cult Favourite"
     },
@@ -706,8 +706,8 @@
       "film_id": "tt0046802",
       "title": "The Bowery Boys Meet the Monsters",
       "year": 1954,
-      "x": -1.5757,
-      "y": -2.3612,
+      "x": -1.5756,
+      "y": -2.3613,
       "archetype": "Genre Picture"
     },
     {
@@ -739,7 +739,7 @@
       "title": "Gorilla at Large",
       "year": 1954,
       "x": -1.6427,
-      "y": -2.1322,
+      "y": -2.1323,
       "archetype": "Genre Picture"
     },
     {
@@ -771,7 +771,7 @@
       "title": "On the Waterfront",
       "year": 1954,
       "x": 2.3973,
-      "y": -0.7282,
+      "y": -0.7281,
       "archetype": "Cult Favourite"
     },
     {
@@ -779,7 +779,7 @@
       "title": "Seven Samurai",
       "year": 1954,
       "x": 4.231,
-      "y": 1.7681,
+      "y": 1.7682,
       "archetype": "Modern Classic"
     },
     {
@@ -794,7 +794,7 @@
       "film_id": "tt0047559",
       "title": "Target Earth",
       "year": 1954,
-      "x": -1.6033,
+      "x": -1.6032,
       "y": -1.9626,
       "archetype": "Genre Picture"
     },
@@ -802,7 +802,7 @@
       "film_id": "tt0047673",
       "title": "White Christmas",
       "year": 1954,
-      "x": 0.3104,
+      "x": 0.3105,
       "y": -0.8674,
       "archetype": "Cult Favourite"
     },
@@ -810,7 +810,7 @@
       "film_id": "tt0047834",
       "title": "Animal Farm",
       "year": 1954,
-      "x": -0.4355,
+      "x": -0.4354,
       "y": -0.8677,
       "archetype": "Genre Picture"
     },
@@ -818,7 +818,7 @@
       "film_id": "tt0047849",
       "title": "Bad Day at Black Rock",
       "year": 1955,
-      "x": 0.6287,
+      "x": 0.6288,
       "y": -1.7415,
       "archetype": "Cult Favourite"
     },
@@ -826,15 +826,15 @@
       "film_id": "tt0047960",
       "title": "Creature with the Atom Brain",
       "year": 1955,
-      "x": -1.6507,
-      "y": -2.0089,
+      "x": -1.6506,
+      "y": -2.009,
       "archetype": "Genre Picture"
     },
     {
       "film_id": "tt0047976",
       "title": "Dementia",
       "year": 1955,
-      "x": -0.9532,
+      "x": -0.9531,
       "y": -1.9218,
       "archetype": "Genre Picture"
     },
@@ -867,7 +867,7 @@
       "title": "King Dinosaur",
       "year": 1955,
       "x": -3.6919,
-      "y": -2.3554,
+      "y": -2.3555,
       "archetype": "Genre Picture"
     },
     {
@@ -890,7 +890,7 @@
       "film_id": "tt0048545",
       "title": "Rebel Without a Cause",
       "year": 1955,
-      "x": 1.8047,
+      "x": 1.8048,
       "y": -1.0415,
       "archetype": "Cult Favourite"
     },
@@ -898,7 +898,7 @@
       "film_id": "tt0048554",
       "title": "Revenge of the Creature",
       "year": 1955,
-      "x": -2.863,
+      "x": -2.8629,
       "y": -1.7209,
       "archetype": "Genre Picture"
     },
@@ -954,7 +954,7 @@
       "film_id": "tt0048973",
       "title": "Baby Doll",
       "year": 1956,
-      "x": 0.9074,
+      "x": 0.9075,
       "y": -1.9033,
       "archetype": "Cult Favourite"
     },
@@ -963,22 +963,22 @@
       "title": "Davy Crockett and the River Pirates",
       "year": 1956,
       "x": -0.7158,
-      "y": -1.6044,
+      "y": -1.6045,
       "archetype": "Genre Picture"
     },
     {
       "film_id": "tt0049169",
       "title": "Earth vs. the Flying Saucers",
       "year": 1956,
-      "x": -0.9614,
-      "y": -1.1028,
+      "x": -0.9613,
+      "y": -1.1029,
       "archetype": "Genre Picture"
     },
     {
       "film_id": "tt0049263",
       "title": "The Girl Can't Help It",
       "year": 1956,
-      "x": -0.252,
+      "x": -0.2519,
       "y": -1.858,
       "archetype": "Genre Picture"
     },
@@ -987,15 +987,15 @@
       "title": "Indestructible Man",
       "year": 1956,
       "x": -2.1611,
-      "y": -1.8626,
+      "y": -1.8627,
       "archetype": "Genre Picture"
     },
     {
       "film_id": "tt0049370",
       "title": "It Conquered the World",
       "year": 1956,
-      "x": -1.872,
-      "y": -1.9019,
+      "x": -1.8719,
+      "y": -1.902,
       "archetype": "Genre Picture"
     },
     {
@@ -1034,8 +1034,8 @@
       "film_id": "tt0049877",
       "title": "The Crossing of Paris",
       "year": 1956,
-      "x": -0.106,
-      "y": -3.7416,
+      "x": -0.1059,
+      "y": -3.7415,
       "archetype": "Cult Favourite"
     },
     {
@@ -1043,15 +1043,15 @@
       "title": "The Werewolf",
       "year": 1956,
       "x": -1.3535,
-      "y": -1.8212,
+      "y": -1.8213,
       "archetype": "Genre Picture"
     },
     {
       "film_id": "tt0049966",
       "title": "Written on the Wind",
       "year": 1956,
-      "x": 1.0717,
-      "y": -1.8532,
+      "x": 1.0718,
+      "y": -1.8531,
       "archetype": "Cult Favourite"
     },
     {
@@ -1059,7 +1059,7 @@
       "title": "Godzilla: King of the Monsters!",
       "year": 1956,
       "x": -0.8689,
-      "y": -2.1551,
+      "y": -2.1552,
       "archetype": "Genre Picture"
     },
     {
@@ -1067,14 +1067,14 @@
       "title": "Attack of the Crab Monsters",
       "year": 1957,
       "x": -2.2006,
-      "y": -1.7854,
+      "y": -1.7855,
       "archetype": "Genre Picture"
     },
     {
       "film_id": "tt0050188",
       "title": "Mother India",
       "year": 1957,
-      "x": 0.9801,
+      "x": 0.98,
       "y": 0.4845,
       "archetype": "Modern Classic"
     },
@@ -1082,7 +1082,7 @@
       "film_id": "tt0050294",
       "title": "The Deadly Mantis",
       "year": 1957,
-      "x": -2.7534,
+      "x": -2.7533,
       "y": -1.0577,
       "archetype": "Genre Picture"
     },
@@ -1099,14 +1099,14 @@
       "title": "The Giant Claw",
       "year": 1957,
       "x": -2.0484,
-      "y": -1.6612,
+      "y": -1.6613,
       "archetype": "Genre Picture"
     },
     {
       "film_id": "tt0050539",
       "title": "The Incredible Shrinking Man",
       "year": 1957,
-      "x": 0.4658,
+      "x": 0.4659,
       "y": -0.9247,
       "archetype": "Cult Favourite"
     },
@@ -1114,7 +1114,7 @@
       "film_id": "tt0050613",
       "title": "Throne of Blood",
       "year": 1957,
-      "x": 1.3447,
+      "x": 1.3448,
       "y": -2.6999,
       "archetype": "Cult Favourite"
     },
@@ -1130,7 +1130,7 @@
       "film_id": "tt0050634",
       "title": "The Cranes Are Flying",
       "year": 1957,
-      "x": 1.5847,
+      "x": 1.5848,
       "y": -3.3262,
       "archetype": "Cult Favourite"
     },
@@ -1138,15 +1138,15 @@
       "film_id": "tt0050783",
       "title": "Nights of Cabiria",
       "year": 1957,
-      "x": 1.4602,
-      "y": -1.527,
+      "x": 1.4603,
+      "y": -1.5269,
       "archetype": "Cult Favourite"
     },
     {
       "film_id": "tt0050798",
       "title": "Old Yeller",
       "year": 1957,
-      "x": 1.0364,
+      "x": 1.0365,
       "y": -1.6323,
       "archetype": "Cult Favourite"
     },
@@ -1154,7 +1154,7 @@
       "film_id": "tt0050873",
       "title": "Quatermass 2",
       "year": 1957,
-      "x": -0.5234,
+      "x": -0.5233,
       "y": -1.3728,
       "archetype": "Genre Picture"
     },
@@ -1163,15 +1163,15 @@
       "title": "Sayonara",
       "year": 1957,
       "x": 0.5565,
-      "y": -0.4069,
+      "y": -0.4068,
       "archetype": "Cult Favourite"
     },
     {
       "film_id": "tt0050985",
       "title": "Big Time Operators",
       "year": 1957,
-      "x": -0.5894,
-      "y": -1.6479,
+      "x": -0.5893,
+      "y": -1.648,
       "archetype": "Genre Picture"
     },
     {
@@ -1186,7 +1186,7 @@
       "film_id": "tt0051196",
       "title": "Will Success Spoil Rock Hunter?",
       "year": 1957,
-      "x": -0.1361,
+      "x": -0.136,
       "y": -1.3699,
       "archetype": "Genre Picture"
     },
@@ -1234,7 +1234,7 @@
       "film_id": "tt0051622",
       "title": "The Fly",
       "year": 1958,
-      "x": 0.236,
+      "x": 0.2361,
       "y": -1.572,
       "archetype": "Cult Favourite"
     },
@@ -1259,7 +1259,7 @@
       "title": "I Married a Monster from Outer Space",
       "year": 1958,
       "x": -0.6239,
-      "y": -1.7661,
+      "y": -1.7662,
       "archetype": "Genre Picture"
     },
     {
@@ -1275,7 +1275,7 @@
       "title": "It! The Terror from Beyond Space",
       "year": 1958,
       "x": -1.3503,
-      "y": -1.4913,
+      "y": -1.4914,
       "archetype": "Genre Picture"
     },
     {
@@ -1283,7 +1283,7 @@
       "title": "The Screaming Skull",
       "year": 1958,
       "x": -2.4863,
-      "y": -1.8806,
+      "y": -1.8807,
       "archetype": "Genre Picture"
     },
     {
@@ -1299,7 +1299,7 @@
       "title": "Some Came Running",
       "year": 1958,
       "x": 0.515,
-      "y": -0.3747,
+      "y": -0.3746,
       "archetype": "Cult Favourite"
     },
     {
@@ -1315,7 +1315,7 @@
       "title": "The Giant Gila Monster",
       "year": 1959,
       "x": -3.9863,
-      "y": -1.0774,
+      "y": -1.0775,
       "archetype": "Genre Picture"
     },
     {
@@ -1323,7 +1323,7 @@
       "title": "Journey to the Center of the Earth",
       "year": 1959,
       "x": 0.4363,
-      "y": -0.5965,
+      "y": -0.5964,
       "archetype": "Cult Favourite"
     },
     {
@@ -1331,7 +1331,7 @@
       "title": "The Killer Shrews",
       "year": 1959,
       "x": -3.2394,
-      "y": -2.4601,
+      "y": -2.4602,
       "archetype": "Genre Picture"
     },
     {
@@ -1346,7 +1346,7 @@
       "film_id": "tt0053134",
       "title": "Good Morning",
       "year": 1959,
-      "x": 1.4481,
+      "x": 1.4482,
       "y": -1.3033,
       "archetype": "Cult Favourite"
     },
@@ -1362,7 +1362,7 @@
       "film_id": "tt0053172",
       "title": "Pillow Talk",
       "year": 1959,
-      "x": 0.8344,
+      "x": 0.8345,
       "y": -1.1021,
       "archetype": "Cult Favourite"
     },
@@ -1402,7 +1402,7 @@
       "film_id": "tt0053459",
       "title": "Eyes Without a Face",
       "year": 1960,
-      "x": 1.6114,
+      "x": 1.6115,
       "y": -3.1394,
       "archetype": "Cult Favourite"
     },
@@ -1434,7 +1434,7 @@
       "film_id": "tt0053677",
       "title": "The Brides of Dracula",
       "year": 1960,
-      "x": -0.6581,
+      "x": -0.658,
       "y": -1.0972,
       "archetype": "Genre Picture"
     },
@@ -1539,7 +1539,7 @@
       "title": "Horrors of Spider Island",
       "year": 1960,
       "x": -3.1205,
-      "y": -1.8685,
+      "y": -1.8686,
       "archetype": "Genre Picture"
     },
     {
@@ -1562,8 +1562,8 @@
       "film_id": "tt0054673",
       "title": "The Beast of Yucca Flats",
       "year": 1961,
-      "x": -3.7785,
-      "y": -1.9588,
+      "x": -3.7784,
+      "y": -1.9589,
       "archetype": "Genre Picture"
     },
     {
@@ -1595,7 +1595,7 @@
       "title": "El Cid",
       "year": 1961,
       "x": 1.9559,
-      "y": 0.0867,
+      "y": 0.0868,
       "archetype": "Modern Classic"
     },
     {
@@ -1618,7 +1618,7 @@
       "film_id": "tt0055031",
       "title": "Judgment at Nuremberg",
       "year": 1961,
-      "x": 2.1093,
+      "x": 2.1092,
       "y": 0.7141,
       "archetype": "Modern Classic"
     },
@@ -1627,7 +1627,7 @@
       "title": "Konga",
       "year": 1961,
       "x": -2.8887,
-      "y": -1.2874,
+      "y": -1.2875,
       "archetype": "Genre Picture"
     },
     {
@@ -1650,7 +1650,7 @@
       "film_id": "tt0055254",
       "title": "One Hundred and One Dalmatians",
       "year": 1961,
-      "x": 1.218,
+      "x": 1.2181,
       "y": 0.037,
       "archetype": "Modern Classic"
     },
@@ -1682,7 +1682,7 @@
       "film_id": "tt0055572",
       "title": "A Woman Is a Woman",
       "year": 1961,
-      "x": 0.2958,
+      "x": 0.2959,
       "y": -2.8545,
       "archetype": "Cult Favourite"
     },
@@ -1699,7 +1699,7 @@
       "title": "Birdman of Alcatraz",
       "year": 1962,
       "x": 1.6937,
-      "y": -0.8898,
+      "y": -0.8897,
       "archetype": "Cult Favourite"
     },
     {
@@ -1715,7 +1715,7 @@
       "title": "Days of Wine and Roses",
       "year": 1962,
       "x": 1.4619,
-      "y": -1.3005,
+      "y": -1.3004,
       "archetype": "Cult Favourite"
     },
     {
@@ -1779,7 +1779,7 @@
       "title": "The Man Who Shot Liberty Valance",
       "year": 1962,
       "x": 2.5026,
-      "y": -0.8161,
+      "y": -0.816,
       "archetype": "Cult Favourite"
     },
     {
@@ -1826,7 +1826,7 @@
       "film_id": "tt0056443",
       "title": "Sanjuro",
       "year": 1962,
-      "x": 1.7937,
+      "x": 1.7938,
       "y": -2.8921,
       "archetype": "Cult Favourite"
     },
@@ -1835,7 +1835,7 @@
       "title": "The Damned",
       "year": 1962,
       "x": -0.6155,
-      "y": -1.4067,
+      "y": -1.4068,
       "archetype": "Genre Picture"
     },
     {
@@ -1922,7 +1922,7 @@
       "film_id": "tt0056923",
       "title": "Charade",
       "year": 1963,
-      "x": 1.7787,
+      "x": 1.7788,
       "y": -0.6528,
       "archetype": "Cult Favourite"
     },
@@ -1963,7 +1963,7 @@
       "title": "It's a Mad, Mad, Mad, Mad World",
       "year": 1963,
       "x": 1.1937,
-      "y": 1.8134,
+      "y": 1.8135,
       "archetype": "Modern Classic"
     },
     {
@@ -1971,7 +1971,7 @@
       "title": "The L-Shaped Room",
       "year": 1963,
       "x": -0.0376,
-      "y": -0.7944,
+      "y": -0.7943,
       "archetype": "Cult Favourite"
     },
     {
@@ -2019,7 +2019,7 @@
       "title": "The Raven",
       "year": 1963,
       "x": -0.2787,
-      "y": -2.1171,
+      "y": -2.1172,
       "archetype": "Cult Favourite"
     },
     {
@@ -2027,7 +2027,7 @@
       "title": "The Servant",
       "year": 1963,
       "x": 1.895,
-      "y": -3.0782,
+      "y": -3.0781,
       "archetype": "Cult Favourite"
     },
     {
@@ -2035,7 +2035,7 @@
       "title": "This Sporting Life",
       "year": 1963,
       "x": 1.0121,
-      "y": -0.5907,
+      "y": -0.5906,
       "archetype": "Cult Favourite"
     },
     {
@@ -2050,7 +2050,7 @@
       "film_id": "tt0057603",
       "title": "Black Sabbath",
       "year": 1963,
-      "x": 0.6562,
+      "x": 0.6563,
       "y": -1.1109,
       "archetype": "Cult Favourite"
     },
@@ -2066,8 +2066,8 @@
       "film_id": "tt0056931",
       "title": "Children of the Damned",
       "year": 1964,
-      "x": -1.7863,
-      "y": -1.8599,
+      "x": -1.7862,
+      "y": -1.86,
       "archetype": "Genre Picture"
     },
     {
@@ -2075,7 +2075,7 @@
       "title": "The Incredibly Strange Creatures Who Stopped Living and Became Mixed-Up Zombies!!?",
       "year": 1964,
       "x": -4.692,
-      "y": -1.0345,
+      "y": -1.0346,
       "archetype": "Genre Picture"
     },
     {
@@ -2091,15 +2091,15 @@
       "title": "The Creeping Terror",
       "year": 1964,
       "x": -3.5873,
-      "y": -1.8593,
+      "y": -1.8594,
       "archetype": "Genre Picture"
     },
     {
       "film_id": "tt0058073",
       "title": "The Evil of Frankenstein",
       "year": 1964,
-      "x": -1.9995,
-      "y": -0.9827,
+      "x": -1.9994,
+      "y": -0.9828,
       "archetype": "Genre Picture"
     },
     {
@@ -2155,7 +2155,7 @@
       "title": "The Umbrellas of Cherbourg",
       "year": 1964,
       "x": 1.6028,
-      "y": -1.5886,
+      "y": -1.5885,
       "archetype": "Cult Favourite"
     },
     {
@@ -2202,7 +2202,7 @@
       "film_id": "tt0058694",
       "title": "Two Thousand Maniacs!",
       "year": 1964,
-      "x": -2.0643,
+      "x": -2.0642,
       "y": -1.0499,
       "archetype": "Genre Picture"
     },
@@ -2219,14 +2219,14 @@
       "title": "At Midnight I'll Take Your Soul",
       "year": 1964,
       "x": -0.8691,
-      "y": -1.2724,
+      "y": -1.2725,
       "archetype": "Genre Picture"
     },
     {
       "film_id": "tt0054240",
       "title": "Orgy of the Dead",
       "year": 1965,
-      "x": -4.774,
+      "x": -4.7739,
       "y": -0.7382,
       "archetype": "Genre Picture"
     },
@@ -2243,7 +2243,7 @@
       "title": "Red Beard",
       "year": 1965,
       "x": 2.5574,
-      "y": -0.5936,
+      "y": -0.5935,
       "archetype": "Cult Favourite"
     },
     {
@@ -2267,15 +2267,15 @@
       "title": "The Collector",
       "year": 1965,
       "x": 0.5188,
-      "y": -0.4432,
+      "y": -0.4431,
       "archetype": "Cult Favourite"
     },
     {
       "film_id": "tt0059076",
       "title": "Curse of the Fly",
       "year": 1965,
-      "x": -1.6178,
-      "y": -1.698,
+      "x": -1.6177,
+      "y": -1.6981,
       "archetype": "Genre Picture"
     },
     {
@@ -2283,7 +2283,7 @@
       "title": "Fantomas Unleashed",
       "year": 1965,
       "x": -0.2665,
-      "y": -0.8775,
+      "y": -0.8776,
       "archetype": "Genre Picture"
     },
     {
@@ -2306,7 +2306,7 @@
       "film_id": "tt0059314",
       "title": "Inside Daisy Clover",
       "year": 1965,
-      "x": -1.4881,
+      "x": -1.488,
       "y": -0.2161,
       "archetype": "Genre Picture"
     },
@@ -2330,7 +2330,7 @@
       "film_id": "tt0059573",
       "title": "A Patch of Blue",
       "year": 1965,
-      "x": 1.0991,
+      "x": 1.0992,
       "y": -1.5317,
       "archetype": "Cult Favourite"
     },
@@ -2346,7 +2346,7 @@
       "film_id": "tt0059646",
       "title": "Repulsion",
       "year": 1965,
-      "x": 1.7481,
+      "x": 1.7482,
       "y": -1.5405,
       "archetype": "Cult Favourite"
     },
@@ -2370,8 +2370,8 @@
       "film_id": "tt0059727",
       "title": "The Skull",
       "year": 1965,
-      "x": -0.9697,
-      "y": -1.4807,
+      "x": -0.9696,
+      "y": -1.4808,
       "archetype": "Genre Picture"
     },
     {
@@ -2379,7 +2379,7 @@
       "title": "The Sound of Music",
       "year": 1965,
       "x": 1.8861,
-      "y": 2.1129,
+      "y": 2.113,
       "archetype": "Modern Classic"
     },
     {
@@ -2387,7 +2387,7 @@
       "title": "City in the Sea",
       "year": 1965,
       "x": -2.6797,
-      "y": -1.0809,
+      "y": -1.081,
       "archetype": "Genre Picture"
     },
     {
@@ -2395,7 +2395,7 @@
       "title": "Nightmare Castle",
       "year": 1965,
       "x": -1.1589,
-      "y": -1.5387,
+      "y": -1.5388,
       "archetype": "Genre Picture"
     },
     {
@@ -2403,7 +2403,7 @@
       "title": "Rasputin: The Mad Monk",
       "year": 1966,
       "x": -1.3479,
-      "y": -1.1648,
+      "y": -1.1649,
       "archetype": "Genre Picture"
     },
     {
@@ -2418,7 +2418,7 @@
       "film_id": "tt0060176",
       "title": "Blow-Up",
       "year": 1966,
-      "x": 1.2654,
+      "x": 1.2655,
       "y": -0.5559,
       "archetype": "Cult Favourite"
     },
@@ -2427,14 +2427,14 @@
       "title": "Carry on Screaming!",
       "year": 1966,
       "x": -0.6322,
-      "y": -0.9993,
+      "y": -0.9994,
       "archetype": "Genre Picture"
     },
     {
       "film_id": "tt0060390",
       "title": "Fahrenheit 451",
       "year": 1966,
-      "x": 0.4467,
+      "x": 0.4468,
       "y": -1.1143,
       "archetype": "Cult Favourite"
     },
@@ -2459,7 +2459,7 @@
       "title": "Masculine Feminine",
       "year": 1966,
       "x": 1.6228,
-      "y": -2.8658,
+      "y": -2.8657,
       "archetype": "Cult Favourite"
     },
     {
@@ -2482,7 +2482,7 @@
       "film_id": "tt0060955",
       "title": "Seconds",
       "year": 1966,
-      "x": 0.5926,
+      "x": 0.5927,
       "y": -1.4674,
       "archetype": "Cult Favourite"
     },
@@ -2490,7 +2490,7 @@
       "film_id": "tt0060959",
       "title": "Daisies",
       "year": 1966,
-      "x": 0.0084,
+      "x": 0.0085,
       "y": -3.5962,
       "archetype": "Cult Favourite"
     },
@@ -2498,7 +2498,7 @@
       "film_id": "tt0061138",
       "title": "A Man and a Woman",
       "year": 1966,
-      "x": 0.1909,
+      "x": 0.191,
       "y": -0.6496,
       "archetype": "Cult Favourite"
     },
@@ -2507,14 +2507,14 @@
       "title": "Who's Afraid of Virginia Woolf?",
       "year": 1966,
       "x": 1.8798,
-      "y": -0.0067,
+      "y": -0.0066,
       "archetype": "Modern Classic"
     },
     {
       "film_id": "tt0058606",
       "title": "Spider Baby or, The Maddest Story Ever Told",
       "year": 1967,
-      "x": -0.48,
+      "x": -0.4799,
       "y": -1.2958,
       "archetype": "Genre Picture"
     },
@@ -2538,7 +2538,7 @@
       "film_id": "tt0061398",
       "title": "Berserk",
       "year": 1967,
-      "x": -1.3476,
+      "x": -1.3475,
       "y": -1.4551,
       "archetype": "Genre Picture"
     },
@@ -2562,8 +2562,8 @@
       "film_id": "tt0061578",
       "title": "The Dirty Dozen",
       "year": 1967,
-      "x": 1.4703,
-      "y": 0.6612,
+      "x": 1.4702,
+      "y": 0.6613,
       "archetype": "Modern Classic"
     },
     {
@@ -2587,7 +2587,7 @@
       "title": "The Graduate",
       "year": 1967,
       "x": 1.7856,
-      "y": 0.3658,
+      "y": 0.3659,
       "archetype": "Modern Classic"
     },
     {
@@ -2602,7 +2602,7 @@
       "film_id": "tt0061811",
       "title": "In the Heat of the Night",
       "year": 1967,
-      "x": 1.5926,
+      "x": 1.5927,
       "y": -0.3685,
       "archetype": "Cult Favourite"
     },
@@ -2642,7 +2642,7 @@
       "film_id": "tt0062168",
       "title": "Five Million Years to Earth",
       "year": 1967,
-      "x": 0.0511,
+      "x": 0.0512,
       "y": -2.2018,
       "archetype": "Cult Favourite"
     },
@@ -2659,7 +2659,7 @@
       "title": "Thoroughly Modern Millie",
       "year": 1967,
       "x": 0.3496,
-      "y": -0.4309,
+      "y": -0.4308,
       "archetype": "Cult Favourite"
     },
     {
@@ -2690,7 +2690,7 @@
       "film_id": "tt0062453",
       "title": "Viy",
       "year": 1967,
-      "x": -0.1247,
+      "x": -0.1246,
       "y": -1.253,
       "archetype": "Genre Picture"
     },
@@ -2699,7 +2699,7 @@
       "title": "Wait Until Dark",
       "year": 1967,
       "x": 1.4953,
-      "y": -1.0776,
+      "y": -1.0775,
       "archetype": "Cult Favourite"
     },
     {
@@ -2722,15 +2722,15 @@
       "film_id": "tt0058946",
       "title": "The Battle of Algiers",
       "year": 1968,
-      "x": 2.6469,
-      "y": -1.624,
+      "x": 2.647,
+      "y": -1.6239,
       "archetype": "Cult Favourite"
     },
     {
       "film_id": "tt0062687",
       "title": "Asterix and Cleopatra",
       "year": 1968,
-      "x": -0.2323,
+      "x": -0.2322,
       "y": -2.1977,
       "archetype": "Cult Favourite"
     },
@@ -2763,7 +2763,7 @@
       "title": "Faces",
       "year": 1968,
       "x": 1.4012,
-      "y": -0.6957,
+      "y": -0.6956,
       "archetype": "Cult Favourite"
     },
     {
@@ -2786,7 +2786,7 @@
       "film_id": "tt0063374",
       "title": "The Odd Couple",
       "year": 1968,
-      "x": 1.6028,
+      "x": 1.6029,
       "y": -0.7801,
       "archetype": "Cult Favourite"
     },
@@ -2826,7 +2826,7 @@
       "film_id": "tt0063823",
       "title": "Yellow Submarine",
       "year": 1968,
-      "x": 0.9872,
+      "x": 0.9873,
       "y": -2.1132,
       "archetype": "Cult Favourite"
     },
@@ -2843,7 +2843,7 @@
       "title": "The Astro-Zombies",
       "year": 1968,
       "x": -2.7356,
-      "y": -1.7062,
+      "y": -1.7063,
       "archetype": "Genre Picture"
     },
     {
@@ -2851,7 +2851,7 @@
       "title": "Once Upon a Time in the West",
       "year": 1968,
       "x": 2.7961,
-      "y": 0.1165,
+      "y": 0.1166,
       "archetype": "Modern Classic"
     },
     {
@@ -2867,7 +2867,7 @@
       "title": "A Quiet Place in the Country",
       "year": 1968,
       "x": -0.0943,
-      "y": -1.5528,
+      "y": -1.5529,
       "archetype": "Genre Picture"
     },
     {
@@ -2883,7 +2883,7 @@
       "title": "Army of Shadows",
       "year": 1969,
       "x": 2.8801,
-      "y": -1.6278,
+      "y": -1.6277,
       "archetype": "Cult Favourite"
     },
     {
@@ -2899,7 +2899,7 @@
       "title": "Butch Cassidy and the Sundance Kid",
       "year": 1969,
       "x": 1.2636,
-      "y": 0.6625,
+      "y": 0.6626,
       "archetype": "Modern Classic"
     },
     {
@@ -2915,7 +2915,7 @@
       "title": "The Castle of Fu Manchu",
       "year": 1969,
       "x": -2.8464,
-      "y": -1.7448,
+      "y": -1.7449,
       "archetype": "Genre Picture"
     },
     {
@@ -2938,7 +2938,7 @@
       "film_id": "tt0064541",
       "title": "Kes",
       "year": 1969,
-      "x": 1.2213,
+      "x": 1.2214,
       "y": -0.5146,
       "archetype": "Cult Favourite"
     },
@@ -2987,7 +2987,7 @@
       "title": "Topaz",
       "year": 1969,
       "x": -0.2245,
-      "y": -0.494,
+      "y": -0.4939,
       "archetype": "Cult Favourite"
     },
     {
@@ -2995,14 +2995,14 @@
       "title": "True Grit",
       "year": 1969,
       "x": 1.4864,
-      "y": -0.1904,
+      "y": -0.1903,
       "archetype": "Modern Classic"
     },
     {
       "film_id": "tt0065214",
       "title": "The Wild Bunch",
       "year": 1969,
-      "x": 2.5871,
+      "x": 2.5872,
       "y": -1.3224,
       "archetype": "Cult Favourite"
     },
@@ -3027,7 +3027,7 @@
       "title": "Airport",
       "year": 1970,
       "x": -0.8072,
-      "y": 0.7385,
+      "y": 0.7384,
       "archetype": "Blockbuster"
     },
     {
@@ -3043,7 +3043,7 @@
       "title": "Five Dolls for an August Moon",
       "year": 1970,
       "x": -1.2842,
-      "y": -1.5713,
+      "y": -1.5714,
       "archetype": "Genre Picture"
     },
     {
@@ -3106,8 +3106,8 @@
       "film_id": "tt0067866",
       "title": "El Topo",
       "year": 1970,
-      "x": 0.5172,
-      "y": -1.9886,
+      "x": 0.5173,
+      "y": -1.9885,
       "archetype": "Cult Favourite"
     },
     {
@@ -3123,15 +3123,15 @@
       "title": "Vampyros Lesbos",
       "year": 1971,
       "x": -1.5888,
-      "y": -1.2164,
+      "y": -1.2165,
       "archetype": "Genre Picture"
     },
     {
       "film_id": "tt0066808",
       "title": "Bananas",
       "year": 1971,
-      "x": -0.0933,
-      "y": -1.1442,
+      "x": -0.0932,
+      "y": -1.1443,
       "archetype": "Cult Favourite"
     },
     {
@@ -3170,7 +3170,7 @@
       "film_id": "tt0067108",
       "title": "Delusions of Grandeur",
       "year": 1971,
-      "x": -0.1662,
+      "x": -0.1661,
       "y": -1.0625,
       "archetype": "Genre Picture"
     },
@@ -3242,7 +3242,7 @@
       "film_id": "tt0067741",
       "title": "Shaft",
       "year": 1971,
-      "x": -0.0425,
+      "x": -0.0424,
       "y": -1.0405,
       "archetype": "Cult Favourite"
     },
@@ -3291,7 +3291,7 @@
       "title": "Zaat",
       "year": 1971,
       "x": -3.1767,
-      "y": -1.4567,
+      "y": -1.4568,
       "archetype": "Genre Picture"
     },
     {
@@ -3314,7 +3314,7 @@
       "film_id": "tt0068361",
       "title": "The Discreet Charm of the Bourgeoisie",
       "year": 1972,
-      "x": 1.9938,
+      "x": 1.9939,
       "y": -2.7091,
       "archetype": "Cult Favourite"
     },
@@ -3338,7 +3338,7 @@
       "film_id": "tt0068655",
       "title": "The Tall Blond Man with One Black Shoe",
       "year": 1972,
-      "x": -0.4024,
+      "x": -0.4023,
       "y": -1.5769,
       "archetype": "Cult Favourite"
     },
@@ -3370,7 +3370,7 @@
       "film_id": "tt0068935",
       "title": "The Way of the Dragon",
       "year": 1972,
-      "x": -0.0714,
+      "x": -0.0713,
       "y": -0.5443,
       "archetype": "Cult Favourite"
     },
@@ -3386,7 +3386,7 @@
       "film_id": "tt0069080",
       "title": "Pete 'n' Tillie",
       "year": 1972,
-      "x": -1.0315,
+      "x": -1.0314,
       "y": -1.788,
       "archetype": "Genre Picture"
     },
@@ -3418,8 +3418,8 @@
       "film_id": "tt0069303",
       "title": "Sounder",
       "year": 1972,
-      "x": 1.0067,
-      "y": -2.1435,
+      "x": 1.0068,
+      "y": -2.1434,
       "archetype": "Cult Favourite"
     },
     {
@@ -3434,7 +3434,7 @@
       "film_id": "tt0068424",
       "title": "The Creeping Flesh",
       "year": 1973,
-      "x": -0.8149,
+      "x": -0.8148,
       "y": -1.346,
       "archetype": "Genre Picture"
     },
@@ -3442,7 +3442,7 @@
       "film_id": "tt0068699",
       "title": "High Plains Drifter",
       "year": 1973,
-      "x": 0.8622,
+      "x": 0.8623,
       "y": -0.581,
       "archetype": "Cult Favourite"
     },
@@ -3466,7 +3466,7 @@
       "film_id": "tt0070016",
       "title": "Charlotte's Web",
       "year": 1973,
-      "x": 0.0881,
+      "x": 0.0882,
       "y": -1.3582,
       "archetype": "Cult Favourite"
     },
@@ -3491,7 +3491,7 @@
       "title": "The Last Detail",
       "year": 1973,
       "x": 1.3051,
-      "y": -1.2443,
+      "y": -1.2442,
       "archetype": "Cult Favourite"
     },
     {
@@ -3506,8 +3506,8 @@
       "film_id": "tt0070511",
       "title": "Papillon",
       "year": 1973,
-      "x": 1.0969,
-      "y": 1.1641,
+      "x": 1.0968,
+      "y": 1.1642,
       "archetype": "Modern Classic"
     },
     {
@@ -3515,14 +3515,14 @@
       "title": "Pat Garrett & Billy the Kid",
       "year": 1973,
       "x": -0.4714,
-      "y": -0.2351,
+      "y": -0.235,
       "archetype": "Cult Favourite"
     },
     {
       "film_id": "tt0070634",
       "title": "The Satanic Rites of Dracula",
       "year": 1973,
-      "x": -1.1867,
+      "x": -1.1866,
       "y": -2.6511,
       "archetype": "Genre Picture"
     },
@@ -3530,7 +3530,7 @@
       "film_id": "tt0070640",
       "title": "Save the Tiger",
       "year": 1973,
-      "x": 0.0389,
+      "x": 0.039,
       "y": -1.9922,
       "archetype": "Cult Favourite"
     },
@@ -3595,7 +3595,7 @@
       "title": "Phase IV",
       "year": 1974,
       "x": -2.0436,
-      "y": -0.5113,
+      "y": -0.5114,
       "archetype": "Genre Picture"
     },
     {
@@ -3610,7 +3610,7 @@
       "film_id": "tt0071141",
       "title": "Fear Eats the Soul",
       "year": 1974,
-      "x": 1.1217,
+      "x": 1.1218,
       "y": -2.5131,
       "archetype": "Cult Favourite"
     },
@@ -3626,8 +3626,8 @@
       "film_id": "tt0071249",
       "title": "Bring Me the Head of Alfredo Garcia",
       "year": 1974,
-      "x": 0.8803,
-      "y": -1.7747,
+      "x": 0.8804,
+      "y": -1.7746,
       "archetype": "Cult Favourite"
     },
     {
@@ -3635,7 +3635,7 @@
       "title": "Captain Kronos: Vampire Hunter",
       "year": 1974,
       "x": -0.6988,
-      "y": -1.1579,
+      "y": -1.158,
       "archetype": "Genre Picture"
     },
     {
@@ -3650,7 +3650,7 @@
       "film_id": "tt0071487",
       "title": "The Phantom of Liberty",
       "year": 1974,
-      "x": 0.6484,
+      "x": 0.6485,
       "y": -3.3039,
       "archetype": "Cult Favourite"
     },
@@ -3690,7 +3690,7 @@
       "film_id": "tt0071970",
       "title": "The Parallax View",
       "year": 1974,
-      "x": 0.2721,
+      "x": 0.2722,
       "y": -1.4188,
       "archetype": "Cult Favourite"
     },
@@ -3698,7 +3698,7 @@
       "film_id": "tt0072271",
       "title": "The Texas Chain Saw Massacre",
       "year": 1974,
-      "x": 1.2582,
+      "x": 1.2583,
       "y": -0.6112,
       "archetype": "Cult Favourite"
     },
@@ -3707,7 +3707,7 @@
       "title": "The Towering Inferno",
       "year": 1974,
       "x": 0.7305,
-      "y": 1.1329,
+      "y": 1.133,
       "archetype": "Modern Classic"
     },
     {
@@ -3723,7 +3723,7 @@
       "title": "The Blue Bead",
       "year": 1974,
       "x": 0.0848,
-      "y": -1.1647,
+      "y": -1.1648,
       "archetype": "Cult Favourite"
     },
     {
@@ -3755,7 +3755,7 @@
       "title": "The Devil's Rain",
       "year": 1975,
       "x": -4.0232,
-      "y": -1.2935,
+      "y": -1.2936,
       "archetype": "Blockbuster"
     },
     {
@@ -3763,7 +3763,7 @@
       "title": "Dog Day Afternoon",
       "year": 1975,
       "x": 2.3288,
-      "y": 0.3654,
+      "y": 0.3655,
       "archetype": "Modern Classic"
     },
     {
@@ -3786,7 +3786,7 @@
       "film_id": "tt0073107",
       "title": "Hester Street",
       "year": 1975,
-      "x": -0.3282,
+      "x": -0.3281,
       "y": -1.5599,
       "archetype": "Genre Picture"
     },
@@ -3794,7 +3794,7 @@
       "film_id": "tt0073341",
       "title": "The Man Who Would Be King",
       "year": 1975,
-      "x": 2.2794,
+      "x": 2.2795,
       "y": -2.825,
       "archetype": "Cult Favourite"
     },
@@ -3811,14 +3811,14 @@
       "title": "One Flew Over the Cuckoo's Nest",
       "year": 1975,
       "x": 2.7881,
-      "y": 1.2616,
+      "y": 1.2617,
       "archetype": "Modern Classic"
     },
     {
       "film_id": "tt0073580",
       "title": "The Passenger",
       "year": 1975,
-      "x": 1.6806,
+      "x": 1.6807,
       "y": -1.7765,
       "archetype": "Cult Favourite"
     },
@@ -3858,7 +3858,7 @@
       "film_id": "tt0073766",
       "title": "The Sunshine Boys",
       "year": 1975,
-      "x": -0.2119,
+      "x": -0.2118,
       "y": -0.6697,
       "archetype": "Genre Picture"
     },
@@ -3875,7 +3875,7 @@
       "title": "Cousin, Cousine",
       "year": 1976,
       "x": -0.0248,
-      "y": -2.3063,
+      "y": -2.3064,
       "archetype": "Genre Picture"
     },
     {
@@ -3907,7 +3907,7 @@
       "title": "Grizzly",
       "year": 1976,
       "x": -3.6832,
-      "y": -0.208,
+      "y": -0.2081,
       "archetype": "Blockbuster"
     },
     {
@@ -3970,7 +3970,7 @@
       "film_id": "tt0252591",
       "title": "King of the Doormen",
       "year": 1976,
-      "x": 0.5203,
+      "x": 0.5204,
       "y": -0.8579,
       "archetype": "Cult Favourite"
     },
@@ -3986,7 +3986,7 @@
       "film_id": "tt0075612",
       "title": "3 Women",
       "year": 1977,
-      "x": 1.4271,
+      "x": 1.4272,
       "y": -3.2407,
       "archetype": "Cult Favourite"
     },
@@ -3995,7 +3995,7 @@
       "title": "The Car",
       "year": 1977,
       "x": -3.405,
-      "y": 0.384,
+      "y": 0.3839,
       "archetype": "Blockbuster"
     },
     {
@@ -4043,7 +4043,7 @@
       "title": "New York, New York",
       "year": 1977,
       "x": -0.084,
-      "y": 0.1874,
+      "y": 0.1875,
       "archetype": "Cult Favourite"
     },
     {
@@ -4067,14 +4067,14 @@
       "title": "Smokey and the Bandit",
       "year": 1977,
       "x": -0.7245,
-      "y": 0.4594,
+      "y": 0.4593,
       "archetype": "Blockbuster"
     },
     {
       "film_id": "tt0076752",
       "title": "The Spy Who Loved Me",
       "year": 1977,
-      "x": 0.1403,
+      "x": 0.1402,
       "y": 1.0802,
       "archetype": "Modern Classic"
     },
@@ -4106,7 +4106,7 @@
       "film_id": "tt0253614",
       "title": "Saban, Son of Saban",
       "year": 1977,
-      "x": 0.9015,
+      "x": 0.9016,
       "y": -0.6276,
       "archetype": "Cult Favourite"
     },
@@ -4138,8 +4138,8 @@
       "film_id": "tt0077405",
       "title": "Days of Heaven",
       "year": 1978,
-      "x": 1.846,
-      "y": -1.6103,
+      "x": 1.8461,
+      "y": -1.6102,
       "archetype": "Cult Favourite"
     },
     {
@@ -4162,7 +4162,7 @@
       "film_id": "tt0077766",
       "title": "Jaws 2",
       "year": 1978,
-      "x": -1.5446,
+      "x": -1.5447,
       "y": 1.0295,
       "archetype": "Blockbuster"
     },
@@ -4195,14 +4195,14 @@
       "title": "An Unmarried Woman",
       "year": 1978,
       "x": 1.0157,
-      "y": -1.1617,
+      "y": -1.1616,
       "archetype": "Cult Favourite"
     },
     {
       "film_id": "tt0079240",
       "title": "The Great Train Robbery",
       "year": 1978,
-      "x": 0.1597,
+      "x": 0.1598,
       "y": -0.8216,
       "archetype": "Cult Favourite"
     },
@@ -4210,8 +4210,8 @@
       "film_id": "tt0080391",
       "title": "Attack of the Killer Tomatoes!",
       "year": 1978,
-      "x": -4.9893,
-      "y": -0.9914,
+      "x": -4.9892,
+      "y": -0.9915,
       "archetype": "Blockbuster"
     },
     {
@@ -4219,7 +4219,7 @@
       "title": "Feyzo, the Polite One",
       "year": 1978,
       "x": 0.751,
-      "y": -0.7903,
+      "y": -0.7902,
       "archetype": "Cult Favourite"
     },
     {
@@ -4242,7 +4242,7 @@
       "film_id": "tt0078723",
       "title": "1941",
       "year": 1979,
-      "x": -2.688,
+      "x": -2.6881,
       "y": 1.0472,
       "archetype": "Blockbuster"
     },
@@ -4259,14 +4259,14 @@
       "title": "All That Jazz",
       "year": 1979,
       "x": 1.2772,
-      "y": -0.2168,
+      "y": -0.2167,
       "archetype": "Cult Favourite"
     },
     {
       "film_id": "tt0078767",
       "title": "The Amityville Horror",
       "year": 1979,
-      "x": -2.7093,
+      "x": -2.7094,
       "y": 1.1852,
       "archetype": "Blockbuster"
     },
@@ -4314,15 +4314,15 @@
       "film_id": "tt0079221",
       "title": "Gol Maal",
       "year": 1979,
-      "x": 1.1317,
-      "y": -0.1683,
+      "x": 1.1318,
+      "y": -0.1682,
       "archetype": "Cult Favourite"
     },
     {
       "film_id": "tt0079271",
       "title": "Hardcore",
       "year": 1979,
-      "x": 0.0664,
+      "x": 0.0665,
       "y": -0.504,
       "archetype": "Cult Favourite"
     },
@@ -4379,7 +4379,7 @@
       "title": "Stalker",
       "year": 1979,
       "x": 2.7997,
-      "y": -0.9478,
+      "y": -0.9477,
       "archetype": "Cult Favourite"
     },
     {
@@ -4394,7 +4394,7 @@
       "film_id": "tt0080057",
       "title": "Zombie",
       "year": 1979,
-      "x": -1.4732,
+      "x": -1.4731,
       "y": -1.007,
       "archetype": "Genre Picture"
     },
@@ -4467,7 +4467,7 @@
       "title": "Cruising",
       "year": 1980,
       "x": -1.7309,
-      "y": -0.0438,
+      "y": -0.0439,
       "archetype": "Blockbuster"
     },
     {
@@ -4515,7 +4515,7 @@
       "title": "Prom Night",
       "year": 1980,
       "x": -2.7632,
-      "y": -0.445,
+      "y": -0.4451,
       "archetype": "Blockbuster"
     },
     {
@@ -4571,7 +4571,7 @@
       "title": "Body Heat",
       "year": 1981,
       "x": 1.316,
-      "y": -0.6938,
+      "y": -0.6937,
       "archetype": "Cult Favourite"
     },
     {
@@ -4579,7 +4579,7 @@
       "title": "Chariots of Fire",
       "year": 1981,
       "x": 1.0794,
-      "y": 0.047,
+      "y": 0.0471,
       "archetype": "Modern Classic"
     },
     {
@@ -4619,7 +4619,7 @@
       "title": "The Final Conflict",
       "year": 1981,
       "x": -3.1959,
-      "y": 0.2809,
+      "y": 0.2808,
       "archetype": "Blockbuster"
     },
     {
@@ -4643,7 +4643,7 @@
       "title": "Friday the 13th: Part 2",
       "year": 1981,
       "x": -3.2377,
-      "y": 0.5924,
+      "y": 0.5923,
       "archetype": "Blockbuster"
     },
     {
@@ -4651,7 +4651,7 @@
       "title": "Heavy Metal",
       "year": 1981,
       "x": -1.1951,
-      "y": -0.3948,
+      "y": -0.3949,
       "archetype": "Genre Picture"
     },
     {
@@ -4675,7 +4675,7 @@
       "title": "My Bloody Valentine",
       "year": 1981,
       "x": -2.2652,
-      "y": -0.5841,
+      "y": -0.5842,
       "archetype": "Blockbuster"
     },
     {
@@ -4747,7 +4747,7 @@
       "title": "Das Boot",
       "year": 1982,
       "x": 2.8171,
-      "y": 0.8369,
+      "y": 0.837,
       "archetype": "Modern Classic"
     },
     {
@@ -4763,7 +4763,7 @@
       "title": "The Beastmaster",
       "year": 1982,
       "x": -2.6678,
-      "y": 0.5298,
+      "y": 0.5297,
       "archetype": "Blockbuster"
     },
     {
@@ -4795,7 +4795,7 @@
       "title": "Gandhi",
       "year": 1982,
       "x": 2.758,
-      "y": 1.5862,
+      "y": 1.5863,
       "archetype": "Modern Classic"
     },
     {
@@ -4819,7 +4819,7 @@
       "title": "Poltergeist",
       "year": 1982,
       "x": 1.2175,
-      "y": 0.3935,
+      "y": 0.3936,
       "archetype": "Modern Classic"
     },
     {
@@ -4874,8 +4874,8 @@
       "film_id": "tt0085154",
       "title": "All the Right Moves",
       "year": 1983,
-      "x": -1.275,
-      "y": -0.8737,
+      "x": -1.2749,
+      "y": -0.8738,
       "archetype": "Genre Picture"
     },
     {
@@ -4898,7 +4898,7 @@
       "film_id": "tt0085407",
       "title": "The Dead Zone",
       "year": 1983,
-      "x": 0.5923,
+      "x": 0.5924,
       "y": -0.4444,
       "archetype": "Cult Favourite"
     },
@@ -4907,7 +4907,7 @@
       "title": "The Dresser",
       "year": 1983,
       "x": 0.8531,
-      "y": -1.6268,
+      "y": -1.6267,
       "archetype": "Cult Favourite"
     },
     {
@@ -4962,7 +4962,7 @@
       "film_id": "tt0086190",
       "title": "Star Wars: Episode VI - Return of the Jedi",
       "year": 1983,
-      "x": 1.3831,
+      "x": 1.383,
       "y": 2.3598,
       "archetype": "Modern Classic"
     },
@@ -5002,7 +5002,7 @@
       "film_id": "tt0086423",
       "title": "Tender Mercies",
       "year": 1983,
-      "x": 0.5056,
+      "x": 0.5057,
       "y": -1.5599,
       "archetype": "Cult Favourite"
     },
@@ -5010,7 +5010,7 @@
       "film_id": "tt0086429",
       "title": "Testament",
       "year": 1983,
-      "x": 0.1583,
+      "x": 0.1584,
       "y": -2.2547,
       "archetype": "Cult Favourite"
     },
@@ -5018,7 +5018,7 @@
       "film_id": "tt0086491",
       "title": "Twilight Zone: The Movie",
       "year": 1983,
-      "x": -1.6639,
+      "x": -1.6638,
       "y": 0.0638,
       "archetype": "Blockbuster"
     },
@@ -5035,7 +5035,7 @@
       "title": "Amadeus",
       "year": 1984,
       "x": 3.216,
-      "y": 1.5809,
+      "y": 1.581,
       "archetype": "Modern Classic"
     },
     {
@@ -5051,7 +5051,7 @@
       "title": "The Bounty",
       "year": 1984,
       "x": 0.2972,
-      "y": -0.2751,
+      "y": -0.275,
       "archetype": "Cult Favourite"
     },
     {
@@ -5067,14 +5067,14 @@
       "title": "A Nightmare on Elm Street",
       "year": 1984,
       "x": 1.0836,
-      "y": -0.0687,
+      "y": -0.0688,
       "archetype": "Modern Classic"
     },
     {
       "film_id": "tt0087884",
       "title": "Paris, Texas",
       "year": 1984,
-      "x": 2.3857,
+      "x": 2.3858,
       "y": -0.5049,
       "archetype": "Cult Favourite"
     },
@@ -5147,14 +5147,14 @@
       "title": "The Toxic Avenger",
       "year": 1984,
       "x": -1.6768,
-      "y": -1.5344,
+      "y": -1.5345,
       "archetype": "Genre Picture"
     },
     {
       "film_id": "tt0088680",
       "title": "After Hours",
       "year": 1985,
-      "x": 1.6088,
+      "x": 1.6089,
       "y": -0.9933,
       "archetype": "Cult Favourite"
     },
@@ -5179,22 +5179,22 @@
       "title": "Demons",
       "year": 1985,
       "x": -0.9752,
-      "y": -0.4623,
+      "y": -0.4624,
       "archetype": "Genre Picture"
     },
     {
       "film_id": "tt0089424",
       "title": "Kiss of the Spider Woman",
       "year": 1985,
-      "x": 1.1338,
-      "y": -0.9306,
+      "x": 1.1339,
+      "y": -0.9305,
       "archetype": "Cult Favourite"
     },
     {
       "film_id": "tt0089643",
       "title": "Murphy's Romance",
       "year": 1985,
-      "x": -0.1886,
+      "x": -0.1885,
       "y": -0.9027,
       "archetype": "Cult Favourite"
     },
@@ -5203,14 +5203,14 @@
       "title": "A Nightmare on Elm Street Part 2: Freddy's Revenge",
       "year": 1985,
       "x": -2.5555,
-      "y": 0.1512,
+      "y": 0.1511,
       "archetype": "Blockbuster"
     },
     {
       "film_id": "tt0089730",
       "title": "Once Bitten",
       "year": 1985,
-      "x": -2.7289,
+      "x": -2.7288,
       "y": -0.4994,
       "archetype": "Blockbuster"
     },
@@ -5227,7 +5227,7 @@
       "title": "Pee-wee's Big Adventure",
       "year": 1985,
       "x": -0.6383,
-      "y": -0.0298,
+      "y": -0.0299,
       "archetype": "Cult Favourite"
     },
     {
@@ -5242,7 +5242,7 @@
       "film_id": "tt0089841",
       "title": "Prizzi's Honor",
       "year": 1985,
-      "x": 1.0065,
+      "x": 1.0066,
       "y": -0.5788,
       "archetype": "Cult Favourite"
     },
@@ -5259,7 +5259,7 @@
       "title": "Rocky IV",
       "year": 1985,
       "x": -1.7972,
-      "y": 1.5524,
+      "y": 1.5523,
       "archetype": "Blockbuster"
     },
     {
@@ -5267,7 +5267,7 @@
       "title": "Silver Bullet",
       "year": 1985,
       "x": -2.6268,
-      "y": 0.0345,
+      "y": 0.0344,
       "archetype": "Blockbuster"
     },
     {
@@ -5275,7 +5275,7 @@
       "title": "Spies Like Us",
       "year": 1985,
       "x": -2.8712,
-      "y": 1.023,
+      "y": 1.0229,
       "archetype": "Blockbuster"
     },
     {
@@ -5306,7 +5306,7 @@
       "film_id": "tt0090223",
       "title": "Twice in a Lifetime",
       "year": 1985,
-      "x": -0.6814,
+      "x": -0.6813,
       "y": -1.8171,
       "archetype": "Genre Picture"
     },
@@ -5378,7 +5378,7 @@
       "film_id": "tt0090886",
       "title": "Crimes of the Heart",
       "year": 1986,
-      "x": -0.7351,
+      "x": -0.735,
       "y": -1.2244,
       "archetype": "Genre Picture"
     },
@@ -5402,7 +5402,7 @@
       "film_id": "tt0091167",
       "title": "Hannah and Her Sisters",
       "year": 1986,
-      "x": 1.8865,
+      "x": 1.8866,
       "y": -0.5347,
       "archetype": "Cult Favourite"
     },
@@ -5435,7 +5435,7 @@
       "title": "The Mission",
       "year": 1986,
       "x": -0.0424,
-      "y": 0.3264,
+      "y": 0.3265,
       "archetype": "Cult Favourite"
     },
     {
@@ -5443,7 +5443,7 @@
       "title": "Police Academy 3: Back in Training",
       "year": 1986,
       "x": -3.3127,
-      "y": 0.5895,
+      "y": 0.5894,
       "archetype": "Blockbuster"
     },
     {
@@ -5458,8 +5458,8 @@
       "film_id": "tt0092106",
       "title": "The Transformers: The Movie",
       "year": 1986,
-      "x": -1.1903,
-      "y": -0.5126,
+      "x": -1.1902,
+      "y": -0.5127,
       "archetype": "Blockbuster"
     },
     {
@@ -5474,7 +5474,7 @@
       "film_id": "tt0092569",
       "title": "Anna",
       "year": 1987,
-      "x": -0.7094,
+      "x": -0.7093,
       "y": -2.8805,
       "archetype": "Genre Picture"
     },
@@ -5531,7 +5531,7 @@
       "title": "Good Morning, Vietnam",
       "year": 1987,
       "x": 1.0075,
-      "y": 0.6159,
+      "y": 0.616,
       "archetype": "Modern Classic"
     },
     {
@@ -5546,7 +5546,7 @@
       "film_id": "tt0093191",
       "title": "Wings of Desire",
       "year": 1987,
-      "x": 1.9096,
+      "x": 1.9097,
       "y": -0.7913,
       "archetype": "Cult Favourite"
     },
@@ -5563,7 +5563,7 @@
       "title": "Ironweed",
       "year": 1987,
       "x": -0.5847,
-      "y": -0.3739,
+      "y": -0.3738,
       "archetype": "Cult Favourite"
     },
     {
@@ -5571,14 +5571,14 @@
       "title": "Jaws: The Revenge",
       "year": 1987,
       "x": -6.1269,
-      "y": 1.0082,
+      "y": 1.0081,
       "archetype": "Blockbuster"
     },
     {
       "film_id": "tt0093428",
       "title": "The Living Daylights",
       "year": 1987,
-      "x": -0.0237,
+      "x": -0.0238,
       "y": 1.1335,
       "archetype": "Modern Classic"
     },
@@ -5586,7 +5586,7 @@
       "film_id": "tt0093437",
       "title": "The Lost Boys",
       "year": 1987,
-      "x": 0.0609,
+      "x": 0.061,
       "y": 0.0733,
       "archetype": "Cult Favourite"
     },
@@ -5611,7 +5611,7 @@
       "title": "Prince of Darkness",
       "year": 1987,
       "x": -1.1902,
-      "y": -0.1729,
+      "y": -0.173,
       "archetype": "Blockbuster"
     },
     {
@@ -5619,7 +5619,7 @@
       "title": "Raising Arizona",
       "year": 1987,
       "x": 0.7292,
-      "y": -0.2824,
+      "y": -0.2825,
       "archetype": "Cult Favourite"
     },
     {
@@ -5642,7 +5642,7 @@
       "film_id": "tt0094142",
       "title": "Throw Momma from the Train",
       "year": 1987,
-      "x": -1.2089,
+      "x": -1.2088,
       "y": -0.1793,
       "archetype": "Genre Picture"
     },
@@ -5666,7 +5666,7 @@
       "film_id": "tt0094862",
       "title": "Child's Play",
       "year": 1988,
-      "x": -0.8276,
+      "x": -0.8275,
       "y": 0.0871,
       "archetype": "Blockbuster"
     },
@@ -5682,8 +5682,8 @@
       "film_id": "tt0094964",
       "title": "Dead Ringers",
       "year": 1988,
-      "x": 1.268,
-      "y": -0.9214,
+      "x": 1.2681,
+      "y": -0.9213,
       "archetype": "Cult Favourite"
     },
     {
@@ -5731,14 +5731,14 @@
       "title": "The Last Temptation of Christ",
       "year": 1988,
       "x": 1.7848,
-      "y": 0.4842,
+      "y": 0.4843,
       "archetype": "Modern Classic"
     },
     {
       "film_id": "tt0095583",
       "title": "Maniac Cop",
       "year": 1988,
-      "x": -2.3539,
+      "x": -2.3538,
       "y": -1.4263,
       "archetype": "Genre Picture"
     },
@@ -5771,7 +5771,7 @@
       "title": "Red Heat",
       "year": 1988,
       "x": -0.751,
-      "y": 0.0456,
+      "y": 0.0455,
       "archetype": "Blockbuster"
     },
     {
@@ -5779,7 +5779,7 @@
       "title": "Return of the Living Dead II",
       "year": 1988,
       "x": -3.3394,
-      "y": -0.2552,
+      "y": -0.2553,
       "archetype": "Blockbuster"
     },
     {
@@ -5834,7 +5834,7 @@
       "film_id": "tt0096933",
       "title": "Black Rain",
       "year": 1989,
-      "x": -0.7223,
+      "x": -0.7224,
       "y": 0.9413,
       "archetype": "Blockbuster"
     },
@@ -5851,7 +5851,7 @@
       "title": "Halloween 5: The Revenge of Michael Myers",
       "year": 1989,
       "x": -4.2993,
-      "y": 0.451,
+      "y": 0.4509,
       "archetype": "Blockbuster"
     },
     {
@@ -5859,7 +5859,7 @@
       "title": "Henry V",
       "year": 1989,
       "x": 1.8799,
-      "y": -0.7808,
+      "y": -0.7807,
       "archetype": "Cult Favourite"
     },
     {
@@ -5891,14 +5891,14 @@
       "title": "Look Who's Talking",
       "year": 1989,
       "x": -1.647,
-      "y": 0.7689,
+      "y": 0.7688,
       "archetype": "Blockbuster"
     },
     {
       "film_id": "tt0097814",
       "title": "Kiki's Delivery Service",
       "year": 1989,
-      "x": 1.4341,
+      "x": 1.4342,
       "y": -0.6675,
       "archetype": "Cult Favourite"
     },
@@ -5963,7 +5963,7 @@
       "title": "Shocker",
       "year": 1989,
       "x": -2.6136,
-      "y": -0.1361,
+      "y": -0.1362,
       "archetype": "Blockbuster"
     },
     {
@@ -5995,7 +5995,7 @@
       "title": "Another 48 Hrs.",
       "year": 1990,
       "x": -3.64,
-      "y": 1.2987,
+      "y": 1.2986,
       "archetype": "Blockbuster"
     },
     {
@@ -6035,7 +6035,7 @@
       "title": "Ghost",
       "year": 1990,
       "x": 0.0347,
-      "y": 1.6802,
+      "y": 1.6801,
       "archetype": "Modern Classic"
     },
     {
@@ -6043,7 +6043,7 @@
       "title": "GoodFellas",
       "year": 1990,
       "x": 3.3696,
-      "y": 1.142,
+      "y": 1.1421,
       "archetype": "Modern Classic"
     },
     {
@@ -6075,14 +6075,14 @@
       "title": "Nightbreed",
       "year": 1990,
       "x": -1.8615,
-      "y": -0.2956,
+      "y": -0.2957,
       "archetype": "Blockbuster"
     },
     {
       "film_id": "tt0100263",
       "title": "La Femme Nikita",
       "year": 1990,
-      "x": 0.7212,
+      "x": 0.7213,
       "y": -0.584,
       "archetype": "Cult Favourite"
     },
@@ -6106,7 +6106,7 @@
       "film_id": "tt0100486",
       "title": "Reversal of Fortune",
       "year": 1990,
-      "x": 1.4878,
+      "x": 1.4879,
       "y": -1.3158,
       "archetype": "Cult Favourite"
     },
@@ -6115,7 +6115,7 @@
       "title": "Rocky V",
       "year": 1990,
       "x": -2.2408,
-      "y": 1.0623,
+      "y": 1.0622,
       "archetype": "Blockbuster"
     },
     {
@@ -6138,7 +6138,7 @@
       "film_id": "tt0100369",
       "title": "The Pit and the Pendulum",
       "year": 1991,
-      "x": -1.4827,
+      "x": -1.4826,
       "y": -3.7729,
       "archetype": "Genre Picture"
     },
@@ -6155,7 +6155,7 @@
       "title": "Body Parts",
       "year": 1991,
       "x": -2.2129,
-      "y": -1.3546,
+      "y": -1.3547,
       "archetype": "Genre Picture"
     },
     {
@@ -6202,7 +6202,7 @@
       "film_id": "tt0101889",
       "title": "The Fisher King",
       "year": 1991,
-      "x": 1.072,
+      "x": 1.0719,
       "y": 0.4413,
       "archetype": "Modern Classic"
     },
@@ -6211,7 +6211,7 @@
       "title": "Highlander II: The Quickening",
       "year": 1991,
       "x": -4.852,
-      "y": 0.5521,
+      "y": 0.552,
       "archetype": "Blockbuster"
     },
     {
@@ -6219,7 +6219,7 @@
       "title": "Hot Shots!",
       "year": 1991,
       "x": -0.2858,
-      "y": 0.264,
+      "y": 0.2639,
       "archetype": "Modern Classic"
     },
     {
@@ -6243,7 +6243,7 @@
       "title": "The Naked Gun 2\u00bd: The Smell of Fear",
       "year": 1991,
       "x": -0.1357,
-      "y": 0.3046,
+      "y": 0.3045,
       "archetype": "Modern Classic"
     },
     {
@@ -6282,7 +6282,7 @@
       "film_id": "tt0102848",
       "title": "Scanners II: The New Order",
       "year": 1991,
-      "x": -1.2829,
+      "x": -1.2828,
       "y": -1.1825,
       "archetype": "Genre Picture"
     },
@@ -6306,7 +6306,7 @@
       "film_id": "tt0103064",
       "title": "Terminator 2: Judgment Day",
       "year": 1991,
-      "x": 2.4083,
+      "x": 2.4082,
       "y": 2.1168,
       "archetype": "Modern Classic"
     },
@@ -6354,7 +6354,7 @@
       "film_id": "tt0104237",
       "title": "Damage",
       "year": 1992,
-      "x": 0.1739,
+      "x": 0.174,
       "y": -0.6619,
       "archetype": "Cult Favourite"
     },
@@ -6362,8 +6362,8 @@
       "film_id": "tt0104409",
       "title": "Hellraiser III: Hell on Earth",
       "year": 1992,
-      "x": -2.5236,
-      "y": -0.3212,
+      "x": -2.5235,
+      "y": -0.3213,
       "archetype": "Blockbuster"
     },
     {
@@ -6395,7 +6395,7 @@
       "title": "The Last of the Mohicans",
       "year": 1992,
       "x": 1.339,
-      "y": 0.4085,
+      "y": 0.4086,
       "archetype": "Modern Classic"
     },
     {
@@ -6410,8 +6410,8 @@
       "film_id": "tt0104797",
       "title": "Malcolm X",
       "year": 1992,
-      "x": 2.411,
-      "y": 1.4042,
+      "x": 2.4109,
+      "y": 1.4043,
       "archetype": "Modern Classic"
     },
     {
@@ -6475,7 +6475,7 @@
       "title": "Sleepwalkers",
       "year": 1992,
       "x": -3.2886,
-      "y": 0.047,
+      "y": 0.0469,
       "archetype": "Blockbuster"
     },
     {
@@ -6491,7 +6491,7 @@
       "title": "Under Siege",
       "year": 1992,
       "x": -0.3234,
-      "y": 0.48,
+      "y": 0.4799,
       "archetype": "Modern Classic"
     },
     {
@@ -6499,7 +6499,7 @@
       "title": "Wayne's World",
       "year": 1992,
       "x": -0.1769,
-      "y": 0.6176,
+      "y": 0.6175,
       "archetype": "Modern Classic"
     },
     {
@@ -6563,14 +6563,14 @@
       "title": "Jason Goes to Hell: The Final Friday",
       "year": 1993,
       "x": -5.2046,
-      "y": 0.3921,
+      "y": 0.392,
       "archetype": "Blockbuster"
     },
     {
       "film_id": "tt0107614",
       "title": "Mrs. Doubtfire",
       "year": 1993,
-      "x": 0.0512,
+      "x": 0.0511,
       "y": 1.7034,
       "archetype": "Modern Classic"
     },
@@ -6611,7 +6611,7 @@
       "title": "Super Mario Bros.",
       "year": 1993,
       "x": -3.9166,
-      "y": 0.5524,
+      "y": 0.5523,
       "archetype": "Blockbuster"
     },
     {
@@ -6627,7 +6627,7 @@
       "title": "What's Eating Gilbert Grape",
       "year": 1993,
       "x": 1.4752,
-      "y": -0.0909,
+      "y": -0.0908,
       "archetype": "Cult Favourite"
     },
     {
@@ -6666,7 +6666,7 @@
       "film_id": "tt0109327",
       "title": "Brainscan",
       "year": 1994,
-      "x": -2.3905,
+      "x": -2.3904,
       "y": -0.84,
       "archetype": "Genre Picture"
     },
@@ -6698,7 +6698,7 @@
       "film_id": "tt0109592",
       "title": "Cemetery Man",
       "year": 1994,
-      "x": -0.3614,
+      "x": -0.3613,
       "y": -1.9075,
       "archetype": "Cult Favourite"
     },
@@ -6739,7 +6739,7 @@
       "title": "Little Women",
       "year": 1994,
       "x": 1.2406,
-      "y": -0.0436,
+      "y": -0.0435,
       "archetype": "Modern Classic"
     },
     {
@@ -6754,7 +6754,7 @@
       "film_id": "tt0110428",
       "title": "The Madness of King George",
       "year": 1994,
-      "x": 1.3719,
+      "x": 1.372,
       "y": -1.2879,
       "archetype": "Cult Favourite"
     },
@@ -6795,7 +6795,7 @@
       "title": "Phantasm III: Lord of the Dead",
       "year": 1994,
       "x": -1.7734,
-      "y": -0.5486,
+      "y": -0.5487,
       "archetype": "Genre Picture"
     },
     {
@@ -6803,7 +6803,7 @@
       "title": "Pulp Fiction",
       "year": 1994,
       "x": 3.6413,
-      "y": 1.9073,
+      "y": 1.9074,
       "archetype": "Modern Classic"
     },
     {
@@ -6882,7 +6882,7 @@
       "film_id": "tt0112288",
       "title": "The Addiction",
       "year": 1995,
-      "x": -0.6728,
+      "x": -0.6727,
       "y": -2.6092,
       "archetype": "Genre Picture"
     },
@@ -6890,8 +6890,8 @@
       "film_id": "tt0112431",
       "title": "Babe",
       "year": 1995,
-      "x": 1.0976,
-      "y": -0.043,
+      "x": 1.0977,
+      "y": -0.0431,
       "archetype": "Modern Classic"
     },
     {
@@ -6906,7 +6906,7 @@
       "film_id": "tt0112471",
       "title": "Before Sunrise",
       "year": 1995,
-      "x": 2.0181,
+      "x": 2.0182,
       "y": -0.5869,
       "archetype": "Cult Favourite"
     },
@@ -6915,7 +6915,7 @@
       "title": "Braveheart",
       "year": 1995,
       "x": 2.1477,
-      "y": 2.5936,
+      "y": 2.5937,
       "archetype": "Modern Classic"
     },
     {
@@ -6930,7 +6930,7 @@
       "film_id": "tt0112625",
       "title": "Candyman: Farewell to the Flesh",
       "year": 1995,
-      "x": -3.4926,
+      "x": -3.4925,
       "y": -0.2274,
       "archetype": "Blockbuster"
     },
@@ -6978,7 +6978,7 @@
       "film_id": "tt0113497",
       "title": "Jumanji",
       "year": 1995,
-      "x": -1.0198,
+      "x": -1.0199,
       "y": 1.7463,
       "archetype": "Blockbuster"
     },
@@ -6986,7 +6986,7 @@
       "film_id": "tt0113568",
       "title": "Ghost in the Shell",
       "year": 1995,
-      "x": 1.334,
+      "x": 1.3341,
       "y": -0.7764,
       "archetype": "Cult Favourite"
     },
@@ -7002,8 +7002,8 @@
       "film_id": "tt0113749",
       "title": "Mallrats",
       "year": 1995,
-      "x": -1.2353,
-      "y": -0.381,
+      "x": -1.2352,
+      "y": -0.3811,
       "archetype": "Blockbuster"
     },
     {
@@ -7011,7 +7011,7 @@
       "title": "Memories",
       "year": 1995,
       "x": 0.4636,
-      "y": -0.2889,
+      "y": -0.2888,
       "archetype": "Cult Favourite"
     },
     {
@@ -7043,7 +7043,7 @@
       "title": "The Quick and the Dead",
       "year": 1995,
       "x": -1.0122,
-      "y": 0.5622,
+      "y": 0.5621,
       "archetype": "Blockbuster"
     },
     {
@@ -7083,7 +7083,7 @@
       "title": "Vampire in Brooklyn",
       "year": 1995,
       "x": -4.4059,
-      "y": 0.3905,
+      "y": 0.3904,
       "archetype": "Blockbuster"
     },
     {
@@ -7146,7 +7146,7 @@
       "film_id": "tt0116163",
       "title": "Ebola Syndrome",
       "year": 1996,
-      "x": -1.9976,
+      "x": -1.9975,
       "y": -0.4631,
       "archetype": "Genre Picture"
     },
@@ -7163,7 +7163,7 @@
       "title": "Escape from L.A.",
       "year": 1996,
       "x": -1.9198,
-      "y": 0.4657,
+      "y": 0.4656,
       "archetype": "Blockbuster"
     },
     {
@@ -7171,7 +7171,7 @@
       "title": "Hellraiser: Bloodline",
       "year": 1996,
       "x": -4.3043,
-      "y": 0.1151,
+      "y": 0.115,
       "archetype": "Blockbuster"
     },
     {
@@ -7179,7 +7179,7 @@
       "title": "The Long Kiss Goodnight",
       "year": 1996,
       "x": -0.7873,
-      "y": 0.966,
+      "y": 0.9659,
       "archetype": "Blockbuster"
     },
     {
@@ -7211,7 +7211,7 @@
       "title": "The People vs. Larry Flynt",
       "year": 1996,
       "x": 1.4509,
-      "y": -0.1092,
+      "y": -0.1091,
       "archetype": "Modern Classic"
     },
     {
@@ -7234,7 +7234,7 @@
       "film_id": "tt0117631",
       "title": "Shine",
       "year": 1996,
-      "x": 1.6071,
+      "x": 1.6072,
       "y": -0.6609,
       "archetype": "Cult Favourite"
     },
@@ -7258,7 +7258,7 @@
       "film_id": "tt0117802",
       "title": "Swingers",
       "year": 1996,
-      "x": 0.6373,
+      "x": 0.6374,
       "y": -1.0346,
       "archetype": "Cult Favourite"
     },
@@ -7266,8 +7266,8 @@
       "film_id": "tt0117883",
       "title": "Thesis",
       "year": 1996,
-      "x": 0.7605,
-      "y": -0.8734,
+      "x": 0.7606,
+      "y": -0.8733,
       "archetype": "Cult Favourite"
     },
     {
@@ -7307,7 +7307,7 @@
       "title": "Batman & Robin",
       "year": 1997,
       "x": -4.359,
-      "y": 2.3683,
+      "y": 2.3682,
       "archetype": "Blockbuster"
     },
     {
@@ -7370,8 +7370,8 @@
       "film_id": "tt0119280",
       "title": "Mrs. Brown",
       "year": 1997,
-      "x": 0.674,
-      "y": -1.3783,
+      "x": 0.6741,
+      "y": -1.3782,
       "archetype": "Cult Favourite"
     },
     {
@@ -7379,7 +7379,7 @@
       "title": "Home Alone 3",
       "year": 1997,
       "x": -2.2374,
-      "y": 0.6306,
+      "y": 0.6305,
       "archetype": "Blockbuster"
     },
     {
@@ -7402,7 +7402,7 @@
       "film_id": "tt0119396",
       "title": "Jackie Brown",
       "year": 1997,
-      "x": 1.3884,
+      "x": 1.3883,
       "y": 1.4165,
       "archetype": "Modern Classic"
     },
@@ -7411,7 +7411,7 @@
       "title": "Princess Mononoke",
       "year": 1997,
       "x": 2.2795,
-      "y": 1.2605,
+      "y": 1.2606,
       "archetype": "Modern Classic"
     },
     {
@@ -7435,7 +7435,7 @@
       "title": "Seven Years in Tibet",
       "year": 1997,
       "x": -0.1518,
-      "y": 1.4732,
+      "y": 1.4733,
       "archetype": "Modern Classic"
     },
     {
@@ -7450,8 +7450,8 @@
       "film_id": "tt0120338",
       "title": "Titanic",
       "year": 1997,
-      "x": 2.7551,
-      "y": 3.3208,
+      "x": 2.755,
+      "y": 3.3209,
       "archetype": "Modern Classic"
     },
     {
@@ -7466,7 +7466,7 @@
       "film_id": "tt0120520",
       "title": "The Wings of the Dove",
       "year": 1997,
-      "x": 0.4327,
+      "x": 0.4328,
       "y": -1.3268,
       "archetype": "Cult Favourite"
     },
@@ -7563,7 +7563,7 @@
       "title": "Halloween H20: 20 Years Later",
       "year": 1998,
       "x": -1.9171,
-      "y": 0.2413,
+      "y": 0.2412,
       "archetype": "Blockbuster"
     },
     {
@@ -7611,7 +7611,7 @@
       "title": "Species II",
       "year": 1998,
       "x": -4.9334,
-      "y": 0.5734,
+      "y": 0.5733,
       "archetype": "Blockbuster"
     },
     {
@@ -7635,7 +7635,7 @@
       "title": "Rushmore",
       "year": 1998,
       "x": 1.5698,
-      "y": -0.6478,
+      "y": -0.6477,
       "archetype": "Cult Favourite"
     },
     {
@@ -7666,7 +7666,7 @@
       "film_id": "tt0147004",
       "title": "Little Voice",
       "year": 1998,
-      "x": 0.0922,
+      "x": 0.0923,
       "y": -1.4875,
       "archetype": "Cult Favourite"
     },
@@ -7675,7 +7675,7 @@
       "title": "Hilary and Jackie",
       "year": 1998,
       "x": 1.0523,
-      "y": -1.4524,
+      "y": -1.4523,
       "archetype": "Cult Favourite"
     },
     {
@@ -7691,7 +7691,7 @@
       "title": "Virus",
       "year": 1999,
       "x": -4.4454,
-      "y": 0.7721,
+      "y": 0.772,
       "archetype": "Blockbuster"
     },
     {
@@ -7731,7 +7731,7 @@
       "title": "The Matrix",
       "year": 1999,
       "x": 2.2836,
-      "y": 2.3407,
+      "y": 2.3408,
       "archetype": "Modern Classic"
     },
     {
@@ -7747,7 +7747,7 @@
       "title": "Fight Club",
       "year": 1999,
       "x": 2.2209,
-      "y": 2.0404,
+      "y": 2.0405,
       "archetype": "Modern Classic"
     },
     {
@@ -7763,7 +7763,7 @@
       "title": "Stigmata",
       "year": 1999,
       "x": -3.1,
-      "y": 1.0868,
+      "y": 1.0867,
       "archetype": "Blockbuster"
     },
     {
@@ -7779,7 +7779,7 @@
       "title": "Deep Blue Sea",
       "year": 1999,
       "x": -1.2676,
-      "y": 0.9897,
+      "y": 0.9896,
       "archetype": "Blockbuster"
     },
     {
@@ -7794,7 +7794,7 @@
       "film_id": "tt0158371",
       "title": "Sweet and Lowdown",
       "year": 1999,
-      "x": 0.1775,
+      "x": 0.1776,
       "y": -1.2411,
       "archetype": "Cult Favourite"
     },
@@ -7826,7 +7826,7 @@
       "film_id": "tt0166896",
       "title": "The Straight Story",
       "year": 1999,
-      "x": 2.0871,
+      "x": 2.0872,
       "y": -0.8624,
       "archetype": "Cult Favourite"
     },
@@ -7835,7 +7835,7 @@
       "title": "The Haunting",
       "year": 1999,
       "x": -3.3004,
-      "y": 1.4388,
+      "y": 1.4387,
       "archetype": "Blockbuster"
     },
     {
@@ -7843,7 +7843,7 @@
       "title": "Boys Don't Cry",
       "year": 1999,
       "x": 1.7373,
-      "y": -0.5733,
+      "y": -0.5732,
       "archetype": "Cult Favourite"
     },
     {
@@ -7859,7 +7859,7 @@
       "title": "The Hurricane",
       "year": 1999,
       "x": 1.4968,
-      "y": 0.7103,
+      "y": 0.7104,
       "archetype": "Modern Classic"
     },
     {
@@ -7899,14 +7899,14 @@
       "title": "Charlie's Angels",
       "year": 2000,
       "x": -1.3589,
-      "y": 1.0325,
+      "y": 1.0324,
       "archetype": "Blockbuster"
     },
     {
       "film_id": "tt0162222",
       "title": "Cast Away",
       "year": 2000,
-      "x": 1.9124,
+      "x": 1.9123,
       "y": 1.8187,
       "archetype": "Modern Classic"
     },
@@ -7915,14 +7915,14 @@
       "title": "Hollow Man",
       "year": 2000,
       "x": -3.1937,
-      "y": 1.923,
+      "y": 1.9229,
       "archetype": "Blockbuster"
     },
     {
       "film_id": "tt0172495",
       "title": "Gladiator",
       "year": 2000,
-      "x": 2.1425,
+      "x": 2.1424,
       "y": 2.6981,
       "archetype": "Modern Classic"
     },
@@ -7939,7 +7939,7 @@
       "title": "Traffic",
       "year": 2000,
       "x": 2.1851,
-      "y": 0.9981,
+      "y": 0.9982,
       "archetype": "Modern Classic"
     },
     {
@@ -7954,7 +7954,7 @@
       "film_id": "tt0187078",
       "title": "Gone in 60 Seconds",
       "year": 2000,
-      "x": -2.2215,
+      "x": -2.2216,
       "y": 2.2545,
       "archetype": "Blockbuster"
     },
@@ -7987,7 +7987,7 @@
       "title": "The Cell",
       "year": 2000,
       "x": -1.8837,
-      "y": 1.0771,
+      "y": 1.077,
       "archetype": "Blockbuster"
     },
     {
@@ -8010,7 +8010,7 @@
       "film_id": "tt0212346",
       "title": "Miss Congeniality",
       "year": 2000,
-      "x": -1.7134,
+      "x": -1.7135,
       "y": 1.6602,
       "archetype": "Blockbuster"
     },
@@ -8019,7 +8019,7 @@
       "title": "Dude, Where's My Car?",
       "year": 2000,
       "x": -3.6833,
-      "y": 1.152,
+      "y": 1.1519,
       "archetype": "Blockbuster"
     },
     {
@@ -8027,7 +8027,7 @@
       "title": "Amores Perros",
       "year": 2000,
       "x": 2.4981,
-      "y": 0.5415,
+      "y": 0.5416,
       "archetype": "Modern Classic"
     },
     {
@@ -8035,14 +8035,14 @@
       "title": "Before Night Falls",
       "year": 2000,
       "x": 1.0871,
-      "y": -0.7643,
+      "y": -0.7642,
       "archetype": "Cult Favourite"
     },
     {
       "film_id": "tt0166924",
       "title": "Mulholland Drive",
       "year": 2001,
-      "x": 2.2936,
+      "x": 2.2935,
       "y": 0.6374,
       "archetype": "Modern Classic"
     },
@@ -8067,7 +8067,7 @@
       "title": "Jason X",
       "year": 2001,
       "x": -4.4449,
-      "y": 0.5369,
+      "y": 0.5368,
       "archetype": "Blockbuster"
     },
     {
@@ -8099,7 +8099,7 @@
       "title": "Valentine",
       "year": 2001,
       "x": -4.6348,
-      "y": 0.5312,
+      "y": 0.5311,
       "archetype": "Blockbuster"
     },
     {
@@ -8107,7 +8107,7 @@
       "title": "Bridget Jones's Diary",
       "year": 2001,
       "x": 0.1701,
-      "y": 0.76,
+      "y": 0.7599,
       "archetype": "Modern Classic"
     },
     {
@@ -8123,7 +8123,7 @@
       "title": "Evolution",
       "year": 2001,
       "x": -2.1305,
-      "y": 1.0537,
+      "y": 1.0536,
       "archetype": "Blockbuster"
     },
     {
@@ -8131,7 +8131,7 @@
       "title": "Shallow Hal",
       "year": 2001,
       "x": -1.5896,
-      "y": 1.2014,
+      "y": 1.2013,
       "archetype": "Blockbuster"
     },
     {
@@ -8186,7 +8186,7 @@
       "film_id": "tt0145487",
       "title": "Spider-Man",
       "year": 2002,
-      "x": 1.4411,
+      "x": 1.441,
       "y": 1.8628,
       "archetype": "Modern Classic"
     },
@@ -8194,7 +8194,7 @@
       "film_id": "tt0167261",
       "title": "The Lord of the Rings: The Two Towers",
       "year": 2002,
-      "x": 3.6699,
+      "x": 3.6698,
       "y": 2.809,
       "archetype": "Modern Classic"
     },
@@ -8235,7 +8235,7 @@
       "title": "The Pianist",
       "year": 2002,
       "x": 3.0558,
-      "y": 1.4564,
+      "y": 1.4565,
       "archetype": "Modern Classic"
     },
     {
@@ -8266,7 +8266,7 @@
       "film_id": "tt0258000",
       "title": "Panic Room",
       "year": 2002,
-      "x": 0.2881,
+      "x": 0.288,
       "y": 1.0228,
       "archetype": "Modern Classic"
     },
@@ -8274,7 +8274,7 @@
       "film_id": "tt0258068",
       "title": "The Quiet American",
       "year": 2002,
-      "x": 0.886,
+      "x": 0.8861,
       "y": -0.9872,
       "archetype": "Cult Favourite"
     },
@@ -8290,7 +8290,7 @@
       "film_id": "tt0264464",
       "title": "Catch Me If You Can",
       "year": 2002,
-      "x": 2.4066,
+      "x": 2.4065,
       "y": 1.8349,
       "archetype": "Modern Classic"
     },
@@ -8306,7 +8306,7 @@
       "film_id": "tt0276751",
       "title": "About a Boy",
       "year": 2002,
-      "x": 0.9943,
+      "x": 0.9944,
       "y": 0.1867,
       "archetype": "Modern Classic"
     },
@@ -8387,7 +8387,7 @@
       "title": "Cabin Fever",
       "year": 2002,
       "x": -1.6012,
-      "y": -0.1098,
+      "y": -0.1099,
       "archetype": "Blockbuster"
     },
     {
@@ -8395,7 +8395,7 @@
       "title": "Terminator 3: Rise of the Machines",
       "year": 2003,
       "x": -0.2578,
-      "y": 1.3999,
+      "y": 1.3998,
       "archetype": "Modern Classic"
     },
     {
@@ -8427,7 +8427,7 @@
       "title": "Once Upon a Time in Mexico",
       "year": 2003,
       "x": -0.8633,
-      "y": 0.7275,
+      "y": 0.7274,
       "archetype": "Blockbuster"
     },
     {
@@ -8442,7 +8442,7 @@
       "film_id": "tt0301470",
       "title": "Jeepers Creepers 2",
       "year": 2003,
-      "x": -3.033,
+      "x": -3.0331,
       "y": 0.9706,
       "archetype": "Blockbuster"
     },
@@ -8451,7 +8451,7 @@
       "title": "Scary Movie 3",
       "year": 2003,
       "x": -2.507,
-      "y": 1.0354,
+      "y": 1.0353,
       "archetype": "Blockbuster"
     },
     {
@@ -8459,14 +8459,14 @@
       "title": "The League of Extraordinary Gentlemen",
       "year": 2003,
       "x": -3.1867,
-      "y": 2.0356,
+      "y": 2.0355,
       "archetype": "Blockbuster"
     },
     {
       "film_id": "tt0311648",
       "title": "Pieces of April",
       "year": 2003,
-      "x": 0.0319,
+      "x": 0.032,
       "y": -1.8904,
       "archetype": "Cult Favourite"
     },
@@ -8483,7 +8483,7 @@
       "title": "House of the Dead",
       "year": 2003,
       "x": -6.6708,
-      "y": 0.46,
+      "y": 0.4599,
       "archetype": "Blockbuster"
     },
     {
@@ -8499,15 +8499,15 @@
       "title": "2 Fast 2 Furious",
       "year": 2003,
       "x": -2.2537,
-      "y": 1.8796,
+      "y": 1.8795,
       "archetype": "Blockbuster"
     },
     {
       "film_id": "tt0328828",
       "title": "American Wedding",
       "year": 2003,
-      "x": -1.6754,
-      "y": 1.2624,
+      "x": -1.6755,
+      "y": 1.2623,
       "archetype": "Blockbuster"
     },
     {
@@ -8531,7 +8531,7 @@
       "title": "Oldboy",
       "year": 2003,
       "x": 1.936,
-      "y": 0.5765,
+      "y": 0.5766,
       "archetype": "Modern Classic"
     },
     {
@@ -8547,7 +8547,7 @@
       "title": "The Girl Next Door",
       "year": 2004,
       "x": -0.9835,
-      "y": 0.8097,
+      "y": 0.8096,
       "archetype": "Blockbuster"
     },
     {
@@ -8570,7 +8570,7 @@
       "film_id": "tt0316654",
       "title": "Spider-Man 2",
       "year": 2004,
-      "x": 1.9229,
+      "x": 1.9228,
       "y": 1.6978,
       "archetype": "Modern Classic"
     },
@@ -8610,7 +8610,7 @@
       "film_id": "tt0332452",
       "title": "Troy",
       "year": 2004,
-      "x": 0.3058,
+      "x": 0.3057,
       "y": 2.8752,
       "archetype": "Modern Classic"
     },
@@ -8643,7 +8643,7 @@
       "title": "50 First Dates",
       "year": 2004,
       "x": -1.2398,
-      "y": 1.4938,
+      "y": 1.4937,
       "archetype": "Blockbuster"
     },
     {
@@ -8651,14 +8651,14 @@
       "title": "Howl's Moving Castle",
       "year": 2004,
       "x": 2.0886,
-      "y": 1.137,
+      "y": 1.1371,
       "archetype": "Modern Classic"
     },
     {
       "film_id": "tt0350258",
       "title": "Ray",
       "year": 2004,
-      "x": 1.5928,
+      "x": 1.5927,
       "y": 1.1587,
       "archetype": "Modern Classic"
     },
@@ -8715,7 +8715,7 @@
       "title": "Kill Bill: Vol. 2",
       "year": 2004,
       "x": 2.1604,
-      "y": 1.4722,
+      "y": 1.4723,
       "archetype": "Modern Classic"
     },
     {
@@ -8739,7 +8739,7 @@
       "title": "Seed of Chucky",
       "year": 2004,
       "x": -3.1535,
-      "y": -0.0341,
+      "y": -0.0342,
       "archetype": "Blockbuster"
     },
     {
@@ -8763,7 +8763,7 @@
       "title": "Fantastic Four",
       "year": 2005,
       "x": -2.5429,
-      "y": 2.1198,
+      "y": 2.1197,
       "archetype": "Blockbuster"
     },
     {
@@ -8779,7 +8779,7 @@
       "title": "Wallace & Gromit: The Curse of the Were-Rabbit",
       "year": 2005,
       "x": 1.4554,
-      "y": -0.0983,
+      "y": -0.0984,
       "archetype": "Modern Classic"
     },
     {
@@ -8787,7 +8787,7 @@
       "title": "Kingdom of Heaven",
       "year": 2005,
       "x": -0.0498,
-      "y": 2.1657,
+      "y": 2.1658,
       "archetype": "Modern Classic"
     },
     {
@@ -8803,7 +8803,7 @@
       "title": "Cinderella Man",
       "year": 2005,
       "x": 1.5765,
-      "y": 1.1427,
+      "y": 1.1428,
       "archetype": "Modern Classic"
     },
     {
@@ -8818,7 +8818,7 @@
       "film_id": "tt0360486",
       "title": "Constantine",
       "year": 2005,
-      "x": -0.8767,
+      "x": -0.8768,
       "y": 1.9323,
       "archetype": "Blockbuster"
     },
@@ -8826,7 +8826,7 @@
       "film_id": "tt0363771",
       "title": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
       "year": 2005,
-      "x": 0.99,
+      "x": 0.9899,
       "y": 1.9597,
       "archetype": "Modern Classic"
     },
@@ -8867,7 +8867,7 @@
       "title": "Hide and Seek",
       "year": 2005,
       "x": -3.2328,
-      "y": 1.3995,
+      "y": 1.3994,
       "archetype": "Blockbuster"
     },
     {
@@ -8955,7 +8955,7 @@
       "title": "Doom",
       "year": 2005,
       "x": -3.5732,
-      "y": 1.2174,
+      "y": 1.2173,
       "archetype": "Blockbuster"
     },
     {
@@ -9043,7 +9043,7 @@
       "title": "The Queen",
       "year": 2006,
       "x": 1.6027,
-      "y": -0.148,
+      "y": -0.1479,
       "archetype": "Modern Classic"
     },
     {
@@ -9051,7 +9051,7 @@
       "title": "Volver",
       "year": 2006,
       "x": 1.7325,
-      "y": 0.1135,
+      "y": 0.1136,
       "archetype": "Modern Classic"
     },
     {
@@ -9090,7 +9090,7 @@
       "film_id": "tt0458352",
       "title": "The Devil Wears Prada",
       "year": 2006,
-      "x": 0.2471,
+      "x": 0.247,
       "y": 1.381,
       "archetype": "Modern Classic"
     },
@@ -9114,7 +9114,7 @@
       "film_id": "tt0477347",
       "title": "Night at the Museum",
       "year": 2006,
-      "x": -1.4173,
+      "x": -1.4174,
       "y": 2.043,
       "archetype": "Blockbuster"
     },
@@ -9155,14 +9155,14 @@
       "title": "30 Days of Night",
       "year": 2007,
       "x": -1.0468,
-      "y": 1.045,
+      "y": 1.0449,
       "archetype": "Blockbuster"
     },
     {
       "film_id": "tt0414055",
       "title": "Elizabeth: The Golden Age",
       "year": 2007,
-      "x": -1.5425,
+      "x": -1.5426,
       "y": 1.0354,
       "archetype": "Blockbuster"
     },
@@ -9203,7 +9203,7 @@
       "title": "Michael Clayton",
       "year": 2007,
       "x": 1.4322,
-      "y": 0.3029,
+      "y": 0.303,
       "archetype": "Modern Classic"
     },
     {
@@ -9243,7 +9243,7 @@
       "title": "Fantastic Four: Rise of the Silver Surfer",
       "year": 2007,
       "x": -2.4412,
-      "y": 1.5863,
+      "y": 1.5862,
       "archetype": "Blockbuster"
     },
     {
@@ -9267,7 +9267,7 @@
       "title": "Aliens vs. Predator: Requiem",
       "year": 2007,
       "x": -4.342,
-      "y": 1.5003,
+      "y": 1.5002,
       "archetype": "Blockbuster"
     },
     {
@@ -9275,7 +9275,7 @@
       "title": "Into the Wild",
       "year": 2007,
       "x": 1.9778,
-      "y": 1.3846,
+      "y": 1.3847,
       "archetype": "Modern Classic"
     },
     {
@@ -9299,7 +9299,7 @@
       "title": "Superbad",
       "year": 2007,
       "x": 1.4603,
-      "y": 1.0129,
+      "y": 1.013,
       "archetype": "Modern Classic"
     },
     {
@@ -9314,7 +9314,7 @@
       "film_id": "tt1038988",
       "title": "REC",
       "year": 2007,
-      "x": 0.6028,
+      "x": 0.6029,
       "y": -0.4086,
       "archetype": "Cult Favourite"
     },
@@ -9330,7 +9330,7 @@
       "film_id": "tt0367882",
       "title": "Indiana Jones and the Kingdom of the Crystal Skull",
       "year": 2008,
-      "x": 0.0095,
+      "x": 0.0094,
       "y": 1.7982,
       "archetype": "Modern Classic"
     },
@@ -9338,7 +9338,7 @@
       "film_id": "tt0371746",
       "title": "Iron Man",
       "year": 2008,
-      "x": 2.0692,
+      "x": 2.0691,
       "y": 1.7929,
       "archetype": "Modern Classic"
     },
@@ -9370,8 +9370,8 @@
       "film_id": "tt0425061",
       "title": "Get Smart",
       "year": 2008,
-      "x": -1.0549,
-      "y": 1.4569,
+      "x": -1.055,
+      "y": 1.4568,
       "archetype": "Blockbuster"
     },
     {
@@ -9411,7 +9411,7 @@
       "title": "The Strangers",
       "year": 2008,
       "x": -1.9505,
-      "y": 0.6185,
+      "y": 0.6184,
       "archetype": "Blockbuster"
     },
     {
@@ -9435,14 +9435,14 @@
       "title": "Mirrors",
       "year": 2008,
       "x": -2.955,
-      "y": 1.426,
+      "y": 1.4259,
       "archetype": "Blockbuster"
     },
     {
       "film_id": "tt0795421",
       "title": "Mamma Mia!",
       "year": 2008,
-      "x": -1.0692,
+      "x": -1.0693,
       "y": 1.717,
       "archetype": "Blockbuster"
     },
@@ -9466,7 +9466,7 @@
       "film_id": "tt0942385",
       "title": "Tropic Thunder",
       "year": 2008,
-      "x": 0.7107,
+      "x": 0.7106,
       "y": 0.9991,
       "archetype": "Modern Classic"
     },
@@ -9475,14 +9475,14 @@
       "title": "The Ruins",
       "year": 2008,
       "x": -2.1218,
-      "y": 0.1422,
+      "y": 0.1421,
       "archetype": "Blockbuster"
     },
     {
       "film_id": "tt0978759",
       "title": "Frozen River",
       "year": 2008,
-      "x": 0.8635,
+      "x": 0.8636,
       "y": -1.5616,
       "archetype": "Cult Favourite"
     },
@@ -9507,7 +9507,7 @@
       "title": "Splinter",
       "year": 2008,
       "x": -1.1104,
-      "y": -2.3259,
+      "y": -2.326,
       "archetype": "Genre Picture"
     },
     {
@@ -9523,7 +9523,7 @@
       "title": "Cloverfield",
       "year": 2008,
       "x": -0.0327,
-      "y": 0.7142,
+      "y": 0.7141,
       "archetype": "Modern Classic"
     },
     {
@@ -9547,7 +9547,7 @@
       "title": "Knowing",
       "year": 2009,
       "x": -1.9619,
-      "y": 1.8356,
+      "y": 1.8355,
       "archetype": "Blockbuster"
     },
     {
@@ -9555,7 +9555,7 @@
       "title": "The Last Station",
       "year": 2009,
       "x": 0.264,
-      "y": -1.1109,
+      "y": -1.1108,
       "archetype": "Cult Favourite"
     },
     {
@@ -9619,7 +9619,7 @@
       "title": "The Girl with the Dragon Tattoo",
       "year": 2009,
       "x": 1.8902,
-      "y": 1.1378,
+      "y": 1.1379,
       "archetype": "Modern Classic"
     },
     {
@@ -9627,7 +9627,7 @@
       "title": "The Final Destination",
       "year": 2009,
       "x": -3.7442,
-      "y": 1.2086,
+      "y": 1.2085,
       "archetype": "Blockbuster"
     },
     {
@@ -9675,7 +9675,7 @@
       "title": "The Twilight Saga: New Moon",
       "year": 2009,
       "x": -2.6995,
-      "y": 2.4655,
+      "y": 2.4654,
       "archetype": "Blockbuster"
     },
     {
@@ -9755,7 +9755,7 @@
       "title": "A Nightmare on Elm Street",
       "year": 2010,
       "x": -3.659,
-      "y": 1.2565,
+      "y": 1.2564,
       "archetype": "Blockbuster"
     },
     {
@@ -9787,7 +9787,7 @@
       "title": "The Social Network",
       "year": 2010,
       "x": 2.6095,
-      "y": 0.8922,
+      "y": 0.8923,
       "archetype": "Modern Classic"
     },
     {
@@ -9811,7 +9811,7 @@
       "title": "The King's Speech",
       "year": 2010,
       "x": 2.4376,
-      "y": 1.1725,
+      "y": 1.1726,
       "archetype": "Modern Classic"
     },
     {
@@ -9842,8 +9842,8 @@
       "film_id": "tt0822847",
       "title": "Priest",
       "year": 2011,
-      "x": -3.2528,
-      "y": 1.0797,
+      "x": -3.2527,
+      "y": 1.0796,
       "archetype": "Blockbuster"
     },
     {
@@ -9867,7 +9867,7 @@
       "title": "The Darkest Hour",
       "year": 2011,
       "x": -4.6725,
-      "y": 1.1523,
+      "y": 1.1522,
       "archetype": "Blockbuster"
     },
     {
@@ -9882,7 +9882,7 @@
       "film_id": "tt1219289",
       "title": "Limitless",
       "year": 2011,
-      "x": 0.1247,
+      "x": 0.1246,
       "y": 1.3514,
       "archetype": "Modern Classic"
     },
@@ -9906,7 +9906,7 @@
       "film_id": "tt1399103",
       "title": "Transformers: Dark of the Moon",
       "year": 2011,
-      "x": -1.4503,
+      "x": -1.4504,
       "y": 3.1943,
       "archetype": "Blockbuster"
     },
@@ -9914,7 +9914,7 @@
       "film_id": "tt1454029",
       "title": "The Help",
       "year": 2011,
-      "x": 1.3602,
+      "x": 1.3601,
       "y": 1.8923,
       "archetype": "Modern Classic"
     },
@@ -9955,7 +9955,7 @@
       "title": "In Time",
       "year": 2011,
       "x": -1.3127,
-      "y": 1.8057,
+      "y": 1.8056,
       "archetype": "Blockbuster"
     },
     {
@@ -9971,7 +9971,7 @@
       "title": "Grave Encounters",
       "year": 2011,
       "x": -2.0958,
-      "y": 0.3098,
+      "y": 0.3097,
       "archetype": "Blockbuster"
     },
     {
@@ -9995,7 +9995,7 @@
       "title": "Lincoln",
       "year": 2012,
       "x": 2.1466,
-      "y": 1.2047,
+      "y": 1.2048,
       "archetype": "Modern Classic"
     },
     {
@@ -10027,7 +10027,7 @@
       "title": "Dredd",
       "year": 2012,
       "x": 0.0858,
-      "y": 0.385,
+      "y": 0.3849,
       "archetype": "Modern Classic"
     },
     {
@@ -10042,7 +10042,7 @@
       "film_id": "tt1531901",
       "title": "Byzantium",
       "year": 2012,
-      "x": -0.3339,
+      "x": -0.3338,
       "y": -1.8356,
       "archetype": "Cult Favourite"
     },
@@ -10051,7 +10051,7 @@
       "title": "The Master",
       "year": 2012,
       "x": 1.6402,
-      "y": 0.249,
+      "y": 0.2491,
       "archetype": "Modern Classic"
     },
     {
@@ -10059,7 +10059,7 @@
       "title": "Amour",
       "year": 2012,
       "x": 2.4291,
-      "y": -0.2851,
+      "y": -0.285,
       "archetype": "Modern Classic"
     },
     {
@@ -10074,7 +10074,7 @@
       "film_id": "tt1707386",
       "title": "Les Mis\u00e9rables",
       "year": 2012,
-      "x": 1.0109,
+      "x": 1.0108,
       "y": 2.1444,
       "archetype": "Modern Classic"
     },
@@ -10082,8 +10082,8 @@
       "film_id": "tt1764651",
       "title": "The Expendables 2",
       "year": 2012,
-      "x": -0.7392,
-      "y": 1.4352,
+      "x": -0.7393,
+      "y": 1.4351,
       "archetype": "Blockbuster"
     },
     {
@@ -10107,7 +10107,7 @@
       "title": "Would You Rather",
       "year": 2012,
       "x": -2.8523,
-      "y": 0.384,
+      "y": 0.3839,
       "archetype": "Blockbuster"
     },
     {
@@ -10139,7 +10139,7 @@
       "title": "Scary Movie 5",
       "year": 2013,
       "x": -5.8986,
-      "y": 1.2636,
+      "y": 1.2635,
       "archetype": "Blockbuster"
     },
     {
@@ -10155,7 +10155,7 @@
       "title": "This Is the End",
       "year": 2013,
       "x": 0.2326,
-      "y": 0.8329,
+      "y": 0.8328,
       "archetype": "Modern Classic"
     },
     {
@@ -10282,7 +10282,7 @@
       "film_id": "tt1843866",
       "title": "Captain America: The Winter Soldier",
       "year": 2014,
-      "x": 1.64,
+      "x": 1.6399,
       "y": 2.1107,
       "archetype": "Modern Classic"
     },
@@ -10299,7 +10299,7 @@
       "title": "Transformers: Age of Extinction",
       "year": 2014,
       "x": -2.4765,
-      "y": 3.571,
+      "y": 3.5709,
       "archetype": "Blockbuster"
     },
     {
@@ -10323,7 +10323,7 @@
       "title": "PK",
       "year": 2014,
       "x": 1.6315,
-      "y": 1.3802,
+      "y": 1.3803,
       "archetype": "Modern Classic"
     },
     {
@@ -10339,7 +10339,7 @@
       "title": "The Fault in Our Stars",
       "year": 2014,
       "x": 1.1843,
-      "y": 1.3821,
+      "y": 1.3822,
       "archetype": "Modern Classic"
     },
     {
@@ -10371,7 +10371,7 @@
       "title": "Wild Tales",
       "year": 2014,
       "x": 1.9662,
-      "y": 0.2111,
+      "y": 0.2112,
       "archetype": "Modern Classic"
     },
     {
@@ -10395,7 +10395,7 @@
       "title": "The Danish Girl",
       "year": 2015,
       "x": 0.2746,
-      "y": 0.7437,
+      "y": 0.7438,
       "archetype": "Modern Classic"
     },
     {
@@ -10403,7 +10403,7 @@
       "title": "Poltergeist",
       "year": 2015,
       "x": -3.2242,
-      "y": 0.6243,
+      "y": 0.6242,
       "archetype": "Blockbuster"
     },
     {
@@ -10411,7 +10411,7 @@
       "title": "Mad Max: Fury Road",
       "year": 2015,
       "x": 2.5874,
-      "y": 1.3864,
+      "y": 1.3865,
       "archetype": "Modern Classic"
     },
     {
@@ -10435,7 +10435,7 @@
       "title": "The Revenant",
       "year": 2015,
       "x": 2.0341,
-      "y": 2.325,
+      "y": 2.3251,
       "archetype": "Modern Classic"
     },
     {
@@ -10491,7 +10491,7 @@
       "title": "Hotel Transylvania 2",
       "year": 2015,
       "x": -1.4713,
-      "y": 1.2843,
+      "y": 1.2842,
       "archetype": "Blockbuster"
     },
     {
@@ -10499,14 +10499,14 @@
       "title": "Crimson Peak",
       "year": 2015,
       "x": -0.0532,
-      "y": 0.5794,
+      "y": 0.5793,
       "archetype": "Modern Classic"
     },
     {
       "film_id": "tt2582496",
       "title": "Me and Earl and the Dying Girl",
       "year": 2015,
-      "x": 1.0588,
+      "x": 1.0589,
       "y": -0.5481,
       "archetype": "Cult Favourite"
     },
@@ -10523,7 +10523,7 @@
       "title": "Pitch Perfect 2",
       "year": 2015,
       "x": -0.4009,
-      "y": 1.0896,
+      "y": 1.0895,
       "archetype": "Modern Classic"
     },
     {
@@ -10539,7 +10539,7 @@
       "title": "The Hateful Eight",
       "year": 2015,
       "x": 1.6705,
-      "y": 2.1459,
+      "y": 2.146,
       "archetype": "Modern Classic"
     },
     {
@@ -10675,7 +10675,7 @@
       "title": "Loving",
       "year": 2016,
       "x": 1.0788,
-      "y": -0.8612,
+      "y": -0.8611,
       "archetype": "Cult Favourite"
     },
     {
@@ -10706,7 +10706,7 @@
       "film_id": "tt0974015",
       "title": "Justice League",
       "year": 2017,
-      "x": -1.7717,
+      "x": -1.7718,
       "y": 2.3566,
       "archetype": "Blockbuster"
     },
@@ -10722,7 +10722,7 @@
       "film_id": "tt1485796",
       "title": "The Greatest Showman",
       "year": 2017,
-      "x": -0.4768,
+      "x": -0.4769,
       "y": 1.7396,
       "archetype": "Blockbuster"
     },
@@ -10746,16 +10746,16 @@
       "film_id": "tt2345759",
       "title": "The Mummy",
       "year": 2017,
-      "x": -3.3278,
-      "y": 2.2741,
+      "x": -3.3279,
+      "y": 2.274,
       "archetype": "Blockbuster"
     },
     {
       "film_id": "tt2527336",
       "title": "Star Wars: Episode VIII - The Last Jedi",
       "year": 2017,
-      "x": 1.758,
-      "y": 2.1549,
+      "x": 1.7579,
+      "y": 2.155,
       "archetype": "Modern Classic"
     },
     {
@@ -10771,7 +10771,7 @@
       "title": "Despicable Me 3",
       "year": 2017,
       "x": -1.4362,
-      "y": 1.4678,
+      "y": 1.4677,
       "archetype": "Blockbuster"
     },
     {
@@ -10779,7 +10779,7 @@
       "title": "Gerald's Game",
       "year": 2017,
       "x": 0.5836,
-      "y": -0.2454,
+      "y": -0.2455,
       "archetype": "Cult Favourite"
     },
     {
@@ -10803,7 +10803,7 @@
       "title": "It Comes at Night",
       "year": 2017,
       "x": 0.1351,
-      "y": -0.8177,
+      "y": -0.8178,
       "archetype": "Cult Favourite"
     },
     {
@@ -10811,7 +10811,7 @@
       "title": "Lady Bird",
       "year": 2017,
       "x": 1.9347,
-      "y": -0.1611,
+      "y": -0.161,
       "archetype": "Modern Classic"
     },
     {
@@ -10883,15 +10883,15 @@
       "title": "First Man",
       "year": 2018,
       "x": 1.8367,
-      "y": 0.7604,
+      "y": 0.7605,
       "archetype": "Modern Classic"
     },
     {
       "film_id": "tt1365519",
       "title": "Tomb Raider",
       "year": 2018,
-      "x": -1.2677,
-      "y": 1.7444,
+      "x": -1.2678,
+      "y": 1.7443,
       "archetype": "Blockbuster"
     },
     {
@@ -10907,7 +10907,7 @@
       "title": "The Cloverfield Paradox",
       "year": 2018,
       "x": -3.1896,
-      "y": 1.0417,
+      "y": 1.0416,
       "archetype": "Blockbuster"
     },
     {
@@ -10938,8 +10938,8 @@
       "film_id": "tt4154756",
       "title": "Avengers: Infinity War",
       "year": 2018,
-      "x": 2.0638,
-      "y": 2.9026,
+      "x": 2.0637,
+      "y": 2.9027,
       "archetype": "Modern Classic"
     },
     {
@@ -10947,7 +10947,7 @@
       "title": "Spider-Man: Into the Spider-Verse",
       "year": 2018,
       "x": 2.6203,
-      "y": 1.2954,
+      "y": 1.2955,
       "archetype": "Modern Classic"
     },
     {
@@ -10971,7 +10971,7 @@
       "title": "Ocean's Eight",
       "year": 2018,
       "x": -0.4734,
-      "y": 1.161,
+      "y": 1.1609,
       "archetype": "Blockbuster"
     },
     {
@@ -11010,8 +11010,8 @@
       "film_id": "tt6966692",
       "title": "Green Book",
       "year": 2018,
-      "x": 1.5787,
-      "y": 1.743,
+      "x": 1.5786,
+      "y": 1.7431,
       "archetype": "Modern Classic"
     },
     {
@@ -11042,7 +11042,7 @@
       "film_id": "tt2527338",
       "title": "Star Wars: Episode IX - The Rise of Skywalker",
       "year": 2019,
-      "x": -0.7668,
+      "x": -0.7669,
       "y": 2.722,
       "archetype": "Blockbuster"
     },
@@ -11066,16 +11066,16 @@
       "film_id": "tt3741700",
       "title": "Godzilla: King of the Monsters",
       "year": 2019,
-      "x": -1.5454,
-      "y": 2.1275,
+      "x": -1.5455,
+      "y": 2.1274,
       "archetype": "Blockbuster"
     },
     {
       "film_id": "tt4154796",
       "title": "Avengers: Endgame",
       "year": 2019,
-      "x": 3.084,
-      "y": 3.3324,
+      "x": 3.0839,
+      "y": 3.3325,
       "archetype": "Modern Classic"
     },
     {
@@ -11090,7 +11090,7 @@
       "film_id": "tt6139732",
       "title": "Aladdin",
       "year": 2019,
-      "x": -0.4534,
+      "x": -0.4535,
       "y": 2.2362,
       "archetype": "Blockbuster"
     },
@@ -11114,7 +11114,7 @@
       "film_id": "tt6565702",
       "title": "X-Men: Dark Phoenix",
       "year": 2019,
-      "x": -2.6167,
+      "x": -2.6168,
       "y": 1.9824,
       "archetype": "Blockbuster"
     },
@@ -11138,7 +11138,7 @@
       "film_id": "tt7131622",
       "title": "Once Upon a Time in... Hollywood",
       "year": 2019,
-      "x": 2.3384,
+      "x": 2.3383,
       "y": 2.0129,
       "archetype": "Modern Classic"
     },
@@ -11146,7 +11146,7 @@
       "film_id": "tt7349950",
       "title": "It: Chapter Two",
       "year": 2019,
-      "x": 0.094,
+      "x": 0.0939,
       "y": 2.4363,
       "archetype": "Modern Classic"
     },
@@ -11203,7 +11203,7 @@
       "title": "Fantasy Island",
       "year": 2020,
       "x": -4.3846,
-      "y": 1.2701,
+      "y": 1.27,
       "archetype": "Blockbuster"
     },
     {
@@ -11211,7 +11211,7 @@
       "title": "Soorarai Pottru",
       "year": 2020,
       "x": 1.5405,
-      "y": 1.1207,
+      "y": 1.1208,
       "archetype": "Modern Classic"
     },
     {
@@ -11226,7 +11226,7 @@
       "film_id": "tt10618286",
       "title": "Mank",
       "year": 2020,
-      "x": 1.082,
+      "x": 1.0821,
       "y": -1.6417,
       "archetype": "Cult Favourite"
     },
@@ -11266,7 +11266,7 @@
       "film_id": "tt4566758",
       "title": "Mulan",
       "year": 2020,
-      "x": -0.5069,
+      "x": -0.507,
       "y": 0.5654,
       "archetype": "Blockbuster"
     },
@@ -11307,7 +11307,7 @@
       "title": "The Hunt",
       "year": 2020,
       "x": -1.3057,
-      "y": 0.0593,
+      "y": 0.0592,
       "archetype": "Blockbuster"
     },
     {
@@ -11339,7 +11339,7 @@
       "title": "Jungle Cruise",
       "year": 2021,
       "x": -0.7249,
-      "y": 1.6231,
+      "y": 1.623,
       "archetype": "Blockbuster"
     },
     {
@@ -11347,7 +11347,7 @@
       "title": "The Tragedy of Macbeth",
       "year": 2021,
       "x": 1.3162,
-      "y": -2.4351,
+      "y": -2.435,
       "archetype": "Cult Favourite"
     },
     {
@@ -11355,7 +11355,7 @@
       "title": "The Worst Person in the World",
       "year": 2021,
       "x": 2.2899,
-      "y": -0.4765,
+      "y": -0.4764,
       "archetype": "Cult Favourite"
     },
     {
@@ -11363,7 +11363,7 @@
       "title": "The Matrix Resurrections",
       "year": 2021,
       "x": -0.52,
-      "y": 1.6371,
+      "y": 1.637,
       "archetype": "Blockbuster"
     },
     {
@@ -11371,7 +11371,7 @@
       "title": "Spider-Man: No Way Home",
       "year": 2021,
       "x": 2.1395,
-      "y": 2.6209,
+      "y": 2.621,
       "archetype": "Modern Classic"
     },
     {
@@ -11394,7 +11394,7 @@
       "film_id": "tt11214590",
       "title": "House of Gucci",
       "year": 2021,
-      "x": 0.0863,
+      "x": 0.0862,
       "y": 1.678,
       "archetype": "Modern Classic"
     },
@@ -11435,7 +11435,7 @@
       "title": "No Time to Die",
       "year": 2021,
       "x": 1.4094,
-      "y": 2.3951,
+      "y": 2.3952,
       "archetype": "Modern Classic"
     },
     {
@@ -11523,7 +11523,7 @@
       "title": "The Guilty",
       "year": 2021,
       "x": -0.5387,
-      "y": 0.0725,
+      "y": 0.0724,
       "archetype": "Blockbuster"
     },
     {
@@ -11570,7 +11570,7 @@
       "film_id": "tt10640346",
       "title": "Babylon",
       "year": 2022,
-      "x": 0.6965,
+      "x": 0.6964,
       "y": 2.0065,
       "archetype": "Modern Classic"
     },
@@ -11579,7 +11579,7 @@
       "title": "The Kashmir Files",
       "year": 2022,
       "x": 1.1716,
-      "y": 1.1369,
+      "y": 1.137,
       "archetype": "Modern Classic"
     },
     {
@@ -11587,14 +11587,14 @@
       "title": "Scream",
       "year": 2022,
       "x": -0.3843,
-      "y": 0.7887,
+      "y": 0.7886,
       "archetype": "Modern Classic"
     },
     {
       "film_id": "tt11813216",
       "title": "The Banshees of Inisherin",
       "year": 2022,
-      "x": 1.9962,
+      "x": 1.9963,
       "y": 0.0756,
       "archetype": "Modern Classic"
     },
@@ -11619,7 +11619,7 @@
       "title": "Barbarian",
       "year": 2022,
       "x": 0.9688,
-      "y": -0.0126,
+      "y": -0.0127,
       "archetype": "Modern Classic"
     },
     {
@@ -11634,15 +11634,15 @@
       "film_id": "tt19770238",
       "title": "Aftersun",
       "year": 2022,
-      "x": 2.0284,
-      "y": -1.0585,
+      "x": 2.0285,
+      "y": -1.0584,
       "archetype": "Cult Favourite"
     },
     {
       "film_id": "tt3704428",
       "title": "Elvis",
       "year": 2022,
-      "x": 1.0953,
+      "x": 1.0952,
       "y": 1.8264,
       "archetype": "Modern Classic"
     },
@@ -11674,8 +11674,8 @@
       "film_id": "tt7657566",
       "title": "Death on the Nile",
       "year": 2022,
-      "x": -0.7312,
-      "y": 1.3151,
+      "x": -0.7313,
+      "y": 1.315,
       "archetype": "Blockbuster"
     },
     {
@@ -11707,7 +11707,7 @@
       "title": "Extraction II",
       "year": 2023,
       "x": 0.1629,
-      "y": 0.6997,
+      "y": 0.6996,
       "archetype": "Modern Classic"
     },
     {
@@ -11731,7 +11731,7 @@
       "title": "Poor Things",
       "year": 2023,
       "x": 2.3628,
-      "y": 0.9025,
+      "y": 0.9026,
       "archetype": "Modern Classic"
     },
     {
@@ -11754,7 +11754,7 @@
       "film_id": "tt1517268",
       "title": "Barbie",
       "year": 2023,
-      "x": 1.0889,
+      "x": 1.0888,
       "y": 1.6215,
       "archetype": "Modern Classic"
     },
@@ -11770,8 +11770,8 @@
       "film_id": "tt21807222",
       "title": "Saw X",
       "year": 2023,
-      "x": -0.1071,
-      "y": 0.5596,
+      "x": -0.1072,
+      "y": 0.5595,
       "archetype": "Modern Classic"
     },
     {
@@ -11794,7 +11794,7 @@
       "film_id": "tt5971474",
       "title": "The Little Mermaid",
       "year": 2023,
-      "x": 0.1879,
+      "x": 0.1878,
       "y": 1.7956,
       "archetype": "Modern Classic"
     },
@@ -11811,7 +11811,7 @@
       "title": "The Super Mario Bros. Movie",
       "year": 2023,
       "x": -1.0362,
-      "y": 1.8519,
+      "y": 1.8518,
       "archetype": "Blockbuster"
     },
     {
@@ -11851,7 +11851,7 @@
       "title": "Dune: Part Two",
       "year": 2024,
       "x": 2.821,
-      "y": 2.3716,
+      "y": 2.3717,
       "archetype": "Modern Classic"
     },
     {
@@ -11867,7 +11867,7 @@
       "title": "Alien: Romulus",
       "year": 2024,
       "x": 0.4328,
-      "y": 1.2633,
+      "y": 1.2632,
       "archetype": "Modern Classic"
     },
     {
@@ -11939,7 +11939,7 @@
       "title": "Smile 2",
       "year": 2024,
       "x": 0.481,
-      "y": 0.7279,
+      "y": 0.7278,
       "archetype": "Modern Classic"
     },
     {
@@ -11979,7 +11979,7 @@
       "title": "Mickey 17",
       "year": 2025,
       "x": 0.6668,
-      "y": 1.1565,
+      "y": 1.1566,
       "archetype": "Modern Classic"
     },
     {
@@ -12018,15 +12018,15 @@
       "film_id": "tt1757678",
       "title": "Avatar: Fire and Ash",
       "year": 2025,
-      "x": 1.044,
-      "y": 3.1045,
+      "x": 1.0195,
+      "y": 3.1162,
       "archetype": "Modern Classic"
     },
     {
       "film_id": "tt22898462",
       "title": "The Conjuring: Last Rites",
       "year": 2025,
-      "x": -0.401,
+      "x": -0.4011,
       "y": 1.3687,
       "archetype": "Modern Classic"
     },
@@ -12043,7 +12043,7 @@
       "title": "The Secret Agent",
       "year": 2025,
       "x": 2.3407,
-      "y": -0.126,
+      "y": -0.1259,
       "archetype": "Modern Classic"
     },
     {
@@ -12059,7 +12059,7 @@
       "title": "Train Dreams",
       "year": 2025,
       "x": 1.6444,
-      "y": -0.4276,
+      "y": -0.4275,
       "archetype": "Cult Favourite"
     },
     {
@@ -12075,7 +12075,7 @@
       "title": "Until Dawn",
       "year": 2025,
       "x": -1.9797,
-      "y": 0.4023,
+      "y": 0.4022,
       "archetype": "Blockbuster"
     },
     {
@@ -12114,8 +12114,8 @@
       "film_id": "tt33014583",
       "title": "Dhurandhar",
       "year": 2025,
-      "x": 2.2922,
-      "y": 2.3509,
+      "x": 2.2921,
+      "y": 2.351,
       "archetype": "Modern Classic"
     },
     {

@@ -50,7 +50,7 @@
         "box_office"
       ],
       "rows": 49963,
-      "sha256": "d2ef748f29abcbdf2d965195e5c27dc3e62cf1d65d6281ef1cc8e18f620df96c"
+      "sha256": "bcb6a144485b43dcd20de0f002546e97e726d09592d627798ce1e54b6f64fa5c"
     },
     "costars": {
       "bytes": 143213,
@@ -66,7 +66,7 @@
       "sha256": "1ce9757758a67fd2635666709884f85016c8f5ba404138b532d67021ef6441a3"
     },
     "films": {
-      "bytes": 283753,
+      "bytes": 283745,
       "columns": [
         "film_id",
         "title",
@@ -90,10 +90,10 @@
         "box_office_est_usd"
       ],
       "rows": 4181,
-      "sha256": "142b42e21a2b4540149ee605bd540e816ee0b52fc669669a3be7b177629fa329"
+      "sha256": "b6394ee5b2fc8b8a4fb375909c1421efec671741a24f84893a9a77d461c71a21"
     },
     "ml_scores": {
-      "bytes": 556265,
+      "bytes": 559637,
       "columns": [
         "contender_id",
         "prestige",
@@ -101,7 +101,7 @@
         "cluster_id"
       ],
       "rows": 49963,
-      "sha256": "3ba39bc9c9ac80301062de7a7db43b1495f953d60ffa1b40a88719b9e7bc6e95"
+      "sha256": "bd5df3872872b66b729b18d2943151685764ccb9095de26e6d67203b64f8166d"
     }
   },
   "version": 1
