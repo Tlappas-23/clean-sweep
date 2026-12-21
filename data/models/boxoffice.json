@@ -7,9 +7,9 @@
         "coverage": 0.417
       },
       "1960": {
-        "films_with_revenue": 260,
+        "films_with_revenue": 262,
         "median_usd": 8000000.0,
-        "coverage": 0.525
+        "coverage": 0.528
       },
       "1970": {
         "films_with_revenue": 358,
@@ -19,7 +19,7 @@
       "1980": {
         "films_with_revenue": 527,
         "median_usd": 28744356.0,
-        "coverage": 0.943
+        "coverage": 0.944
       },
       "1990": {
         "films_with_revenue": 561,
@@ -33,7 +33,7 @@
       },
       "2010": {
         "films_with_revenue": 584,
-        "median_usd": 176893350.0,
+        "median_usd": 177219398.0,
         "coverage": 0.978
       },
       "2020": {
@@ -57,10 +57,10 @@
         "actor": 10000000.0,
         "actress": 7615000.0,
         "comedy": 9750000.0,
-        "director": 9996178.0,
-        "horror": 1733100.0,
-        "picture": 9175000.0,
-        "supporting_actor": 9996178.0,
+        "director": 10000000.0,
+        "horror": 1731550.0,
+        "picture": 9250000.0,
+        "supporting_actor": 10000000.0,
         "supporting_actress": 8200000.0
       },
       "1970": {
@@ -104,14 +104,14 @@
         "supporting_actress": 130195052.0
       },
       "2010": {
-        "actor": 252442974.0,
+        "actor": 255407969.0,
         "actress": 216600000.0,
         "comedy": 183756428.0,
-        "director": 251735904.0,
+        "director": 252300000.0,
         "horror": 74700000.0,
-        "picture": 235957472.0,
-        "supporting_actor": 251171807.0,
-        "supporting_actress": 212902372.0
+        "picture": 236412453.0,
+        "supporting_actor": 252300000.0,
+        "supporting_actress": 214945591.0
       },
       "2020": {
         "actor": 126542249.0,
@@ -126,44 +126,44 @@
     }
   },
   "validation": {
-    "n_known": 3377,
-    "n_missing": 804,
-    "beta": 0.7467,
+    "n_known": 3379,
+    "n_missing": 802,
+    "beta": 0.7463,
     "within_year_spearman": {
       "estimator": {
-        "mean": 0.5269,
-        "ci95": 0.0721,
+        "mean": 0.5317,
+        "ci95": 0.0719,
         "n_years": 76
       },
       "group_median": {
-        "mean": 0.2205,
-        "ci95": 0.0912,
+        "mean": 0.2531,
+        "ci95": 0.0834,
         "n_years": 76
       },
       "votes_only": {
-        "mean": 0.4663,
-        "ci95": 0.078,
+        "mean": 0.4456,
+        "ci95": 0.0858,
         "n_years": 76
       }
     },
     "vs_group_median": {
       "n_years": 76,
-      "median_gain": 0.2251,
-      "years_improved": 65,
-      "p_value": 4.682297602241479e-11,
+      "median_gain": 0.2863,
+      "years_improved": 57,
+      "p_value": 1.3284533632390836e-07,
       "test": "wilcoxon signed-rank (one-sided)",
       "significant_at_05": true
     },
     "vs_votes_only": {
       "n_years": 76,
-      "median_gain": 0.036,
-      "years_improved": 45,
-      "p_value": 0.016950236028648306,
+      "median_gain": 0.0398,
+      "years_improved": 43,
+      "p_value": 0.002597657091732441,
       "test": "wilcoxon signed-rank (one-sided)",
       "significant_at_05": true
     },
-    "mean_absolute_log_error": 1.0781,
-    "share_within_factor_of_3": 0.668,
+    "mean_absolute_log_error": 1.0792,
+    "share_within_factor_of_3": 0.6727,
     "min_group": 8,
     "folds": 5
   }

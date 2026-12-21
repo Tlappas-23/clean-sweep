@@ -1,10 +1,10 @@
 {
   "scope": "six Academy categories only; genre crowns excluded as circular",
-  "n_rows": 47601,
+  "n_rows": 47618,
   "n_winners": 460,
   "split": {
     "train_below": 2019,
-    "n_train": 42680,
+    "n_train": 42697,
     "n_test": 4921
   },
   "leakage_audit": {
@@ -21,7 +21,7 @@
       },
       {
         "feature": "imdb_rating",
-        "auc": 0.7332
+        "auc": 0.7331
       },
       {
         "feature": "audience",
@@ -29,15 +29,15 @@
       },
       {
         "feature": "rt_critic",
-        "auc": 0.6918
+        "auc": 0.6919
       },
       {
         "feature": "genre_Drama",
-        "auc": 0.6726
+        "auc": 0.6731
       },
       {
         "feature": "runtime_minutes",
-        "auc": 0.6707
+        "auc": 0.6705
       },
       {
         "feature": "prior_nominations",
@@ -45,47 +45,47 @@
       },
       {
         "feature": "popularity",
-        "auc": 0.6415
+        "auc": 0.6416
       },
       {
         "feature": "box_office",
-        "auc": 0.6135
+        "auc": 0.6136
       }
     ],
     "suspected_leaks": [],
     "clean": true
   },
   "held_out_auc": {
-    "point": 0.9053,
+    "point": 0.9049,
     "ci95": [
-      0.8643,
-      0.942
+      0.8645,
+      0.9413
     ],
     "resamples": 2000,
     "n_positives": 43
   },
   "permutation_test": {
-    "observed_auc": 0.9053,
-    "null_mean_auc": 0.4332,
-    "null_max_auc": 0.6744,
-    "null_sd": 0.0984,
+    "observed_auc": 0.9049,
+    "null_mean_auc": 0.4505,
+    "null_max_auc": 0.6002,
+    "null_sd": 0.0801,
     "rounds": 50,
     "p_value": 0.0196,
     "beats_null": true
   },
   "baselines": {
     "model": {
-      "roc_auc": 0.9053,
-      "average_precision": 0.2115,
+      "roc_auc": 0.9049,
+      "average_precision": 0.2257,
       "n": 4921
     },
     "acclaim (IMDb rating percentile)": {
-      "roc_auc": 0.7926,
-      "average_precision": 0.0292,
+      "roc_auc": 0.7928,
+      "average_precision": 0.0293,
       "n": 4921
     },
     "popularity (vote count percentile)": {
-      "roc_auc": 0.7238,
+      "roc_auc": 0.7239,
       "average_precision": 0.0385,
       "n": 4921
     },
@@ -101,21 +101,21 @@
     }
   },
   "calibration": {
-    "brier": 0.0491,
+    "brier": 0.0471,
     "brier_constant_baseline": 0.0087,
     "beats_constant": false,
-    "ece": 0.0903,
+    "ece": 0.089,
     "base_rate": 0.00874,
-    "mean_predicted": 0.099,
+    "mean_predicted": 0.0977,
     "note": "Fitted with class_weight='balanced', which inflates probabilities. Prestige is a within-pool rank, where inflation cancels, so ranking quality (ROC-AUC) is the supported claim and calibration is not."
   },
-  "beats_best_baseline_by": 0.1127,
+  "beats_best_baseline_by": 0.1121,
   "margin_over_best_baseline": {
     "baseline": "acclaim (IMDb rating percentile)",
-    "point": 0.1128,
+    "point": 0.1121,
     "ci95": [
-      0.0442,
-      0.1794
+      0.0443,
+      0.1798
     ],
     "resamples": 2000,
     "excludes_zero": true

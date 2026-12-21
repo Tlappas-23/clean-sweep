@@ -1,7 +1,7 @@
 {
   "tables": {
     "actors": {
-      "bytes": 60654,
+      "bytes": 61060,
       "columns": [
         "person_id",
         "name",
@@ -20,11 +20,11 @@
         "cluster_id",
         "casting_type"
       ],
-      "rows": 1244,
-      "sha256": "1dd5153b72893957d14b28ac3a5114b9249a127c9832bb58f1264493c0d75802"
+      "rows": 1246,
+      "sha256": "126ad8f4bf081e971005287491ca8e06205462655628fefca7ca697806ff8edf"
     },
     "contenders": {
-      "bytes": 1961757,
+      "bytes": 1896813,
       "columns": [
         "contender_id",
         "category",
@@ -49,11 +49,11 @@
         "popularity",
         "box_office"
       ],
-      "rows": 49963,
-      "sha256": "4a5611eb8e78db6181bdcac2beb4e2b7d2f5d0a6158e968965a9991763b5e0f5"
+      "rows": 49980,
+      "sha256": "badd4d9f3316d769af189a19bb55cfc4942176ccd1e745dae5c11647c14c236b"
     },
     "costars": {
-      "bytes": 143213,
+      "bytes": 143832,
       "columns": [
         "actor_a",
         "actor_b",
@@ -62,11 +62,11 @@
         "best_film_id",
         "best_notability"
       ],
-      "rows": 17891,
-      "sha256": "1ce9757758a67fd2635666709884f85016c8f5ba404138b532d67021ef6441a3"
+      "rows": 17919,
+      "sha256": "150c968753f6bb88e4dda50744a79366e70256954a1f63f5f6d5017beaa69297"
     },
     "films": {
-      "bytes": 283747,
+      "bytes": 283714,
       "columns": [
         "film_id",
         "title",
@@ -90,18 +90,18 @@
         "box_office_est_usd"
       ],
       "rows": 4181,
-      "sha256": "d240d0fe98a572778cdd0e8b097e3719f4615b7e9204d787b025486679cfbc40"
+      "sha256": "cc66a2c2390d05ed71ad4a499d9fb12e38d815c9ad101e06d51f7b5c82cd7e2c"
     },
     "ml_scores": {
-      "bytes": 559637,
+      "bytes": 556273,
       "columns": [
         "contender_id",
         "prestige",
         "archetype",
         "cluster_id"
       ],
-      "rows": 49963,
-      "sha256": "bd5df3872872b66b729b18d2943151685764ccb9095de26e6d67203b64f8166d"
+      "rows": 49980,
+      "sha256": "879270fec91ad726575c9c5311b883c4fe7b5dc98afd2f4f88c744ef74d16178"
     }
   },
   "version": 1
