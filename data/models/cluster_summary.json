@@ -258,7 +258,7 @@
       "film_id": "tt0043515",
       "title": "The Strange Case of the Man and the Beast",
       "year": 1951,
-      "x": -1.3462,
+      "x": -1.3461,
       "y": -2.813,
       "archetype": "Genre Picture"
     },
@@ -394,7 +394,7 @@
       "film_id": "tt0044741",
       "title": "Ikiru",
       "year": 1952,
-      "x": 2.9241,
+      "x": 2.9242,
       "y": -1.9721,
       "archetype": "Cult Favourite"
     },
@@ -482,7 +482,7 @@
       "film_id": "tt0202948",
       "title": "Ghost Story: Passion in Fukagawa",
       "year": 1952,
-      "x": -1.7075,
+      "x": -1.7074,
       "y": -3.1357,
       "archetype": "Genre Picture"
     },
@@ -827,7 +827,7 @@
       "title": "Dementia",
       "year": 1955,
       "x": -0.9575,
-      "y": -1.9162,
+      "y": -1.9163,
       "archetype": "Genre Picture"
     },
     {
@@ -3307,7 +3307,7 @@
       "title": "Avanti!",
       "year": 1972,
       "x": 0.5326,
-      "y": -0.9267,
+      "y": -0.9266,
       "archetype": "Cult Favourite"
     },
     {
@@ -4339,7 +4339,7 @@
       "title": "Chapter Two",
       "year": 1979,
       "x": -1.3399,
-      "y": -0.9309,
+      "y": -0.9308,
       "archetype": "Genre Picture"
     },
     {
@@ -5395,7 +5395,7 @@
       "title": "Friday the 13th Part VI: Jason Lives",
       "year": 1986,
       "x": -2.4772,
-      "y": -0.0138,
+      "y": -0.0139,
       "archetype": "Blockbuster"
     },
     {
@@ -5706,7 +5706,7 @@
       "film_id": "tt0095159",
       "title": "A Fish Called Wanda",
       "year": 1988,
-      "x": 1.5135,
+      "x": 1.5134,
       "y": 0.2989,
       "archetype": "Modern Classic"
     },
@@ -6138,7 +6138,7 @@
       "film_id": "tt0100369",
       "title": "The Pit and the Pendulum",
       "year": 1991,
-      "x": -1.4948,
+      "x": -1.4947,
       "y": -3.7628,
       "archetype": "Genre Picture"
     },
@@ -7395,7 +7395,7 @@
       "title": "As Good as It Gets",
       "year": 1997,
       "x": 1.4285,
-      "y": 1.4773,
+      "y": 1.4774,
       "archetype": "Modern Classic"
     },
     {
@@ -8482,7 +8482,7 @@
       "film_id": "tt0325710",
       "title": "The Last Samurai",
       "year": 2003,
-      "x": 0.7724,
+      "x": 0.7723,
       "y": 2.4796,
       "archetype": "Modern Classic"
     },
@@ -11219,7 +11219,7 @@
       "title": "Demon Slayer: Kimetsu no Yaiba - The Movie: Mugen Train",
       "year": 2020,
       "x": 1.2909,
-      "y": 1.0775,
+      "y": 1.0776,
       "archetype": "Modern Classic"
     },
     {
@@ -11330,7 +11330,7 @@
       "film_id": "tt10954652",
       "title": "Old",
       "year": 2021,
-      "x": -1.4846,
+      "x": -1.4847,
       "y": 0.9095,
       "archetype": "Blockbuster"
     },
@@ -11387,7 +11387,7 @@
       "title": "The Last Duel",
       "year": 2021,
       "x": 1.2951,
-      "y": 0.8221,
+      "y": 0.8222,
       "archetype": "Modern Classic"
     },
     {
@@ -11498,7 +11498,7 @@
       "film_id": "tt10192406",
       "title": "Causeway",
       "year": 2022,
-      "x": -0.1612,
+      "x": -0.1611,
       "y": -0.692,
       "archetype": "Cult Favourite"
     },
