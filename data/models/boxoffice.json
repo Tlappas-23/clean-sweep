@@ -55,13 +55,13 @@
       },
       "1960": {
         "actor": 10000000.0,
-        "actress": 7615000.0,
+        "actress": 7600000.0,
         "comedy": 9750000.0,
         "director": 10000000.0,
         "horror": 1731550.0,
-        "picture": 9250000.0,
-        "supporting_actor": 10000000.0,
-        "supporting_actress": 8200000.0
+        "picture": 9175000.0,
+        "supporting_actor": 9996178.0,
+        "supporting_actress": 8123077.0
       },
       "1970": {
         "actor": 20833252.0,
@@ -128,20 +128,20 @@
   "validation": {
     "n_known": 3379,
     "n_missing": 802,
-    "beta": 0.7463,
+    "beta": 0.7464,
     "within_year_spearman": {
       "estimator": {
-        "mean": 0.5317,
-        "ci95": 0.0719,
+        "mean": 0.5321,
+        "ci95": 0.072,
         "n_years": 76
       },
       "group_median": {
-        "mean": 0.2531,
-        "ci95": 0.0834,
+        "mean": 0.2536,
+        "ci95": 0.0836,
         "n_years": 76
       },
       "votes_only": {
-        "mean": 0.4456,
+        "mean": 0.4447,
         "ci95": 0.0858,
         "n_years": 76
       }
@@ -158,12 +158,12 @@
       "n_years": 76,
       "median_gain": 0.0398,
       "years_improved": 43,
-      "p_value": 0.002597657091732441,
+      "p_value": 0.0025529216664973934,
       "test": "wilcoxon signed-rank (one-sided)",
       "significant_at_05": true
     },
-    "mean_absolute_log_error": 1.0792,
-    "share_within_factor_of_3": 0.6727,
+    "mean_absolute_log_error": 1.0791,
+    "share_within_factor_of_3": 0.673,
     "min_group": 8,
     "folds": 5
   }

@@ -1,148 +1,148 @@
 {
   "model": "HistGradientBoostingClassifier",
   "metrics": {
-    "roc_auc": 0.941497975708502,
-    "average_precision": 0.4091240211520816,
-    "brier": 0.04844926586597856,
-    "n_train": 44853,
+    "roc_auc": 0.9400325270770614,
+    "average_precision": 0.3925945951112498,
+    "brier": 0.04858948447832068,
+    "n_train": 44868,
     "n_test": 5127
   },
   "feature_importances": [
     {
       "feature": "billing",
-      "importance": 0.15492335374926475
+      "importance": 0.15589397557008888
     },
     {
       "feature": "audience",
-      "importance": 0.04738606872210114
+      "importance": 0.05445309526281179
     },
     {
       "feature": "category",
-      "importance": 0.03014498771583791
-    },
-    {
-      "feature": "box_office",
-      "importance": 0.01260528045953151
+      "importance": 0.03428872971383088
     },
     {
       "feature": "metascore",
-      "importance": 0.01077684348939414
+      "importance": 0.013549949825253437
+    },
+    {
+      "feature": "box_office",
+      "importance": 0.01131527042458207
     },
     {
       "feature": "popularity",
-      "importance": 0.009681995916813735
+      "importance": 0.009823869338039314
     },
     {
       "feature": "genre_Horror",
-      "importance": 0.0028257033115332677
-    },
-    {
-      "feature": "genre_Animation",
-      "importance": 0.0017121699712792538
-    },
-    {
-      "feature": "genre_Action",
-      "importance": 0.0014792899408283989
-    },
-    {
-      "feature": "genre_Sci-Fi",
-      "importance": 0.001393127789888937
+      "importance": 0.003244402920516265
     },
     {
       "feature": "rt_critic",
-      "importance": 0.0012308384373161507
+      "importance": 0.0018962593861378662
     },
     {
       "feature": "genre_Mystery",
-      "importance": 0.0008294404650680098
+      "importance": 0.0012913941658880379
     },
     {
-      "feature": "prior_nominations",
-      "importance": 0.0005754524378006387
+      "feature": "genre_Action",
+      "importance": 0.0012021177203362932
+    },
+    {
+      "feature": "genre_Sci-Fi",
+      "importance": 0.0011633620540502543
+    },
+    {
+      "feature": "genre_Animation",
+      "importance": 0.0011529810720093403
     },
     {
       "feature": "genre_Comedy",
-      "importance": 0.00011661303159278269
+      "importance": 0.0006546939340461355
     },
     {
-      "feature": "genre_Fantasy",
-      "importance": 4.706045191875674e-05
+      "feature": "prior_nominations",
+      "importance": 0.00048686805771820386
+    },
+    {
+      "feature": "genre_Thriller",
+      "importance": 0.0004214678708605479
     }
   ],
   "calibration": [
     {
-      "bin_mean_pred": 0.018794701927047977,
-      "bin_frac_pos": 0.000998502246630055,
-      "count": 4006
+      "bin_mean_pred": 0.019695914101905222,
+      "bin_frac_pos": 0.000754906894816306,
+      "count": 3974
     },
     {
-      "bin_mean_pred": 0.1420308812779144,
-      "bin_frac_pos": 0.011799410029498525,
-      "count": 339
+      "bin_mean_pred": 0.14069888867092728,
+      "bin_frac_pos": 0.013850415512465374,
+      "count": 361
     },
     {
-      "bin_mean_pred": 0.24675131781855217,
-      "bin_frac_pos": 0.016129032258064516,
-      "count": 186
+      "bin_mean_pred": 0.24704756660346913,
+      "bin_frac_pos": 0.011049723756906077,
+      "count": 181
     },
     {
-      "bin_mean_pred": 0.34404721572006675,
-      "bin_frac_pos": 0.008695652173913044,
-      "count": 115
+      "bin_mean_pred": 0.344363642019328,
+      "bin_frac_pos": 0.022058823529411766,
+      "count": 136
     },
     {
-      "bin_mean_pred": 0.4495107954980625,
-      "bin_frac_pos": 0.030303030303030304,
-      "count": 99
+      "bin_mean_pred": 0.4512061645688987,
+      "bin_frac_pos": 0.023255813953488372,
+      "count": 86
     },
     {
-      "bin_mean_pred": 0.5513086865829905,
-      "bin_frac_pos": 0.02197802197802198,
-      "count": 91
-    },
-    {
-      "bin_mean_pred": 0.6501193899606741,
-      "bin_frac_pos": 0.029411764705882353,
-      "count": 68
-    },
-    {
-      "bin_mean_pred": 0.7481860484244808,
+      "bin_mean_pred": 0.5472860816068725,
       "bin_frac_pos": 0.03333333333333333,
-      "count": 60
+      "count": 90
     },
     {
-      "bin_mean_pred": 0.8515158929378698,
-      "bin_frac_pos": 0.1565217391304348,
-      "count": 115
+      "bin_mean_pred": 0.6479542020989635,
+      "bin_frac_pos": 0.025,
+      "count": 80
     },
     {
-      "bin_mean_pred": 0.9350466603218663,
-      "bin_frac_pos": 0.375,
-      "count": 48
+      "bin_mean_pred": 0.7514814142651142,
+      "bin_frac_pos": 0.057971014492753624,
+      "count": 69
+    },
+    {
+      "bin_mean_pred": 0.8504601634392182,
+      "bin_frac_pos": 0.14423076923076922,
+      "count": 104
+    },
+    {
+      "bin_mean_pred": 0.9369838795888268,
+      "bin_frac_pos": 0.391304347826087,
+      "count": 46
     }
   ],
   "by_category_group": {
     "academy": {
       "n_test": 4921,
       "positives_test": 43,
-      "roc_auc": 0.9263542054025191,
-      "average_precision": 0.26720551065555753,
+      "roc_auc": 0.9243828484796477,
+      "average_precision": 0.2365508081338672,
       "ranking": {
-        "mrr": 0.4435998022273639,
-        "hit_at_1": 0.30952380952380953,
-        "hit_at_5": 0.5952380952380952,
-        "precision_at_5": 0.11904761904761907,
+        "mrr": 0.4092232816336824,
+        "hit_at_1": 0.2857142857142857,
+        "hit_at_5": 0.5714285714285714,
+        "precision_at_5": 0.1142857142857143,
         "n_pools": 42
       }
     },
     "genre_crown": {
       "n_test": 206,
       "positives_test": 14,
-      "roc_auc": 0.9761904761904762,
-      "average_precision": 0.800112930547713,
+      "roc_auc": 0.9802827380952381,
+      "average_precision": 0.828899171004434,
       "ranking": {
-        "mrr": 0.7619047619047619,
-        "hit_at_1": 0.5714285714285714,
+        "mrr": 0.8333333333333333,
+        "hit_at_1": 0.7142857142857143,
         "hit_at_5": 1.0,
         "precision_at_5": 0.20000000000000004,
         "n_pools": 14
@@ -150,25 +150,25 @@
     }
   },
   "ranking": {
-    "mrr": 0.5231760421467133,
-    "hit_at_1": 0.375,
-    "hit_at_5": 0.6964285714285714,
-    "precision_at_5": 0.1392857142857143,
+    "mrr": 0.5152507945585951,
+    "hit_at_1": 0.39285714285714285,
+    "hit_at_5": 0.6785714285714286,
+    "precision_at_5": 0.1357142857142857,
     "n_pools": 56
   },
   "nominee_task": {
-    "roc_auc": 0.9626190119074955,
-    "average_precision": 0.7505794599374526,
-    "brier": 0.06655827583201934,
-    "n_train": 44853,
+    "roc_auc": 0.9626598273671971,
+    "average_precision": 0.7490656477347496,
+    "brier": 0.06614403631257036,
+    "n_train": 44868,
     "n_test": 5127,
     "positives_train": 2803,
     "positives_test": 313,
     "ranking": {
-      "mrr": 0.9017857142857143,
-      "hit_at_1": 0.8392857142857143,
+      "mrr": 0.8949404761904762,
+      "hit_at_1": 0.8214285714285714,
       "hit_at_5": 1.0,
-      "precision_at_5": 0.6821428571428572,
+      "precision_at_5": 0.6928571428571428,
       "n_pools": 56
     }
   },
@@ -187,7 +187,7 @@
   },
   "prestige": {
     "method": "5-fold GroupKFold by year, percentile of P(win) within (year, category)",
-    "n_scored": 49980
+    "n_scored": 49995
   },
   "features": [
     "imdb_rating",

@@ -1,7 +1,7 @@
 {
   "tables": {
     "actors": {
-      "bytes": 61060,
+      "bytes": 61096,
       "columns": [
         "person_id",
         "name",
@@ -21,10 +21,10 @@
         "casting_type"
       ],
       "rows": 1246,
-      "sha256": "126ad8f4bf081e971005287491ca8e06205462655628fefca7ca697806ff8edf"
+      "sha256": "e45dcbcaadff3d33fbebf97279460aee9d21cf6397d7a568907605a691347c3c"
     },
     "contenders": {
-      "bytes": 1960481,
+      "bytes": 1897541,
       "columns": [
         "contender_id",
         "category",
@@ -49,11 +49,11 @@
         "popularity",
         "box_office"
       ],
-      "rows": 49980,
-      "sha256": "3ff06a2e62de64041dd16f628f6135d3d767adb4a8d66a536c051b681acfd67b"
+      "rows": 49995,
+      "sha256": "f3a8f5f2f8eb9bf80f0191737d97a27511d4a8736cb8a74c65c3bac9dde8cee1"
     },
     "costars": {
-      "bytes": 143832,
+      "bytes": 143423,
       "columns": [
         "actor_a",
         "actor_b",
@@ -63,10 +63,10 @@
         "best_notability"
       ],
       "rows": 17919,
-      "sha256": "150c968753f6bb88e4dda50744a79366e70256954a1f63f5f6d5017beaa69297"
+      "sha256": "2c37aad0359461913a237d3c5c2e02ad84e2d7fb09748ac79a6b2a53bdc5c0cd"
     },
     "films": {
-      "bytes": 283746,
+      "bytes": 283827,
       "columns": [
         "film_id",
         "title",
@@ -90,18 +90,18 @@
         "box_office_est_usd"
       ],
       "rows": 4181,
-      "sha256": "b3429df984b5e5b082f271d414d9b49b4006020052a267a9bc88270016264b7b"
+      "sha256": "bf3e6945b826c16fa35ffe2a123a963cc41ba11e745a68575b15c4ce74574a16"
     },
     "ml_scores": {
-      "bytes": 555186,
+      "bytes": 555793,
       "columns": [
         "contender_id",
         "prestige",
         "archetype",
         "cluster_id"
       ],
-      "rows": 49980,
-      "sha256": "13fd3a6c9f76db1cf17821b003ae0209eb2ac2aa222593522c7d413f0cf867d2"
+      "rows": 49995,
+      "sha256": "8f671415a2d18fd51468e73e3385384d26f2e9bb52d5fc6a614a4a50de5b7261"
     }
   },
   "version": 1

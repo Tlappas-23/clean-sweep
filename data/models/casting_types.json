@@ -1,12 +1,12 @@
 {
   "k": 6,
   "silhouette": {
-    "4": 0.1431,
-    "5": 0.1449,
-    "6": 0.1479,
-    "7": 0.1464,
-    "8": 0.1415,
-    "9": 0.134
+    "4": 0.1427,
+    "5": 0.1458,
+    "6": 0.1503,
+    "7": 0.1468,
+    "8": 0.1393,
+    "9": 0.1357
   },
   "features": [
     "fame",
@@ -33,52 +33,52 @@
   "types": [
     {
       "label": "Ensemble Player",
-      "size": 211,
-      "mean_fame": 12.849,
-      "mean_lead_share": 0.074,
-      "median_year": 1976,
+      "size": 166,
+      "mean_fame": 12.512,
+      "mean_lead_share": 0.12,
+      "median_year": 1969,
       "examples": [
-        "Billy Burke",
-        "Taylor Lautner",
-        "Allen Covert",
-        "Burgess Meredith",
-        "Richard Roxburgh"
+        "Teri Garr",
+        "Frederic Forrest",
+        "Takashi Shimura",
+        "Simon Oakland",
+        "Penelope Ann Miller"
       ]
     },
     {
       "label": "Working Actor",
-      "size": 231,
-      "mean_fame": 14.432,
-      "mean_lead_share": 0.225,
+      "size": 243,
+      "mean_fame": 14.398,
+      "mean_lead_share": 0.193,
       "median_year": 1990,
       "examples": [
         "Anthony Daniels",
         "Stellan Skarsg\u00e5rd",
-        "Sean Bean",
         "Djimon Hounsou",
-        "Jon Favreau"
+        "Jon Favreau",
+        "Mark Hamill"
       ]
     },
     {
       "label": "Marquee Lead",
-      "size": 237,
-      "mean_fame": 14.781,
-      "mean_lead_share": 0.596,
-      "median_year": 2007,
+      "size": 244,
+      "mean_fame": 15.041,
+      "mean_lead_share": 0.509,
+      "median_year": 2009,
       "examples": [
+        "Mark Ruffalo",
+        "Ian McKellen",
         "Chris Evans",
         "Chris Hemsworth",
-        "Orlando Bloom",
-        "Tom Hardy",
-        "Zoe Salda\u00f1a"
+        "Orlando Bloom"
       ]
     },
     {
       "label": "Blockbuster Regular",
-      "size": 133,
+      "size": 127,
       "mean_fame": 15.522,
-      "mean_lead_share": 0.645,
-      "median_year": 1999,
+      "mean_lead_share": 0.654,
+      "median_year": 1998,
       "examples": [
         "Brad Pitt",
         "Samuel L. Jackson",
@@ -89,30 +89,30 @@
     },
     {
       "label": "Supporting Regular",
-      "size": 299,
-      "mean_fame": 14.72,
-      "mean_lead_share": 0.107,
-      "median_year": 2007,
+      "size": 308,
+      "mean_fame": 14.434,
+      "mean_lead_share": 0.078,
+      "median_year": 2003,
       "examples": [
-        "Cillian Murphy",
-        "Andy Serkis",
-        "Don Cheadle",
-        "Benedict Cumberbatch",
-        "Sean Astin"
+        "Clark Gregg",
+        "Dave Bautista",
+        "Alan Tudyk",
+        "Mark Strong",
+        "Pete Postlethwaite"
       ]
     },
     {
-      "label": "Prestige Lead",
-      "size": 135,
-      "mean_fame": 12.679,
-      "mean_lead_share": 0.67,
-      "median_year": 1964,
+      "label": "Golden Age Star",
+      "size": 158,
+      "mean_fame": 13.064,
+      "mean_lead_share": 0.753,
+      "median_year": 1972,
       "examples": [
-        "Henry Fonda",
-        "James Stewart",
-        "Chris Sarandon",
-        "Richard Dreyfuss",
-        "Takashi Shimura"
+        "Matthew Broderick",
+        "Daniel Day-Lewis",
+        "John Cusack",
+        "David Carradine",
+        "Billy Crystal"
       ]
     }
   ]
